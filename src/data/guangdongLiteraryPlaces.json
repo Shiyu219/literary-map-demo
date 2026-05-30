@@ -1,0 +1,3393 @@
+{
+  "meta": {
+    "region": "广东省",
+    "version": "1.1.0",
+    "description": "广东文艺地点本地数据库（已合并扩充数据）"
+  },
+  "places": [
+    {
+      "id": "gz-dongshankou",
+      "category": "文学",
+      "city": "广州",
+      "title": "在红砖洋楼间偶遇史铁生的余温",
+      "location": "东山口新河浦历史街区",
+      "currentLocationLabel": "恤孤院路附近",
+      "distance": "320m",
+      "duration": "约35分钟",
+      "tags": [
+        "文学发生地",
+        "红砖洋楼",
+        "民国余韵"
+      ],
+      "aiReason": "午后斜阳穿过老榕树，在斑驳红砖上投下细碎金影。走在这里，仿佛能听见史铁生笔下关于生命与时间的低语。微风中带着广府旧日的温润，极适合此刻放空与慢行。",
+      "relatedWorks": "史铁生《我与地坛》",
+      "poeticCaption": "每一块红砖，都在替时间挽留那些温柔的人。",
+      "route": [
+        "东山口地铁站",
+        "逵园艺术馆",
+        "春园旧址",
+        "培正路"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "gz-shamian",
+      "category": "电影",
+      "city": "广州",
+      "title": "沙面树影：一部未完成的黑白默片",
+      "location": "沙面历史文化街区",
+      "currentLocationLabel": "沙面南街附近",
+      "distance": "580m",
+      "duration": "约45分钟",
+      "tags": [
+        "电影取景",
+        "欧陆旧影",
+        "江风入港",
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "巴洛克铁艺栏杆与珠江江风交织，沙面像被按下了慢镜头。许多港片与文艺片曾在此取景——此刻你走过的，正是镜头里那道被反复凝视的光。",
+      "relatedWorks": "《公仆》取景地 / 王蓝《沙面往事》 / 《大地》 / 《东方快车》",
+      "poeticCaption": "日光穿透拱形窗棂，像一封未付邮资的情书。",
+      "route": [
+        "沙面南街",
+        "露德圣母堂",
+        "旧领事馆群",
+        "珠江边步道"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&q=80",
+      "description": "白墙绿树，欧式廊柱倒映水面。沿沙面大街漫行，仿佛走进了一部被遗忘的民国小说。",
+      "relatedPeople": [
+        "赛珍珠"
+      ],
+      "sourceUrls": [
+        "https://you.ctrip.com/travels/guangzhou152/4121903.html"
+      ],
+      "coordinates": {
+        "lat": 23.1046,
+        "lng": 113.2422
+      },
+      "address": "广州市荔湾区沙面大街"
+    },
+    {
+      "id": "gz-yongqingfang",
+      "category": "戏剧",
+      "city": "广州",
+      "title": "永庆坊：粤剧声从麻石巷里浮起",
+      "location": "荔湾永庆坊",
+      "currentLocationLabel": "恩宁路附近",
+      "distance": "410m",
+      "duration": "约40分钟",
+      "tags": [
+        "粤剧文化",
+        "西关大屋",
+        "活态传承",
+        "戏剧/剧场相关地点",
+        "戏剧博物馆",
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "恩宁路的骑楼底下，粤剧博物馆里隐约传来唱段。西关大屋的满洲窗将光切成色块，戏剧不只在台上——它活在巷口的茶气与匠人的手纹里。",
+      "relatedWorks": "粤剧《帝女花》 / 红线女艺术传承 / 《紫钗记》 / 《三家巷》",
+      "poeticCaption": "唱词未落，巷口的猫已先入了戏。",
+      "route": [
+        "永庆坊入口",
+        "粤剧艺术博物馆",
+        "李小龙祖居",
+        "荔枝湾涌"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&w=800&q=80",
+      "description": "荔枝湾畔，仿古园林倒映水中。粤剧的流觞曲水，在这里化作可触摸的历史褶皱。",
+      "relatedPeople": [
+        "红线女",
+        "白雪仙",
+        "唐涤生",
+        "李小龙",
+        "詹天佑"
+      ],
+      "sourceUrls": [
+        "https://www.gz.gov.cn/zlgz/gzly/wzgz/wbcg/content/post_9589231.html",
+        "http://www.lw.gov.cn/zwgkk/gzjg/qjdbsc/dbj/hldb/content/post_9730490.html",
+        "http://www.lw.gov.cn/zwgkk/gzjg/qjdbsc/dbj/hldb/content/post_9052456.html",
+        "https://baike.baidu.com/item/%E5%B9%BF%E5%B7%9E%E5%B8%82%E8%A5%BF%E5%85%B3%E6%B0%B8%E5%BA%86%E5%9D%8A%E6%97%85%E6%B8%B8%E5%8C%BA/60425701"
+      ],
+      "coordinates": {
+        "lat": 23.1182,
+        "lng": 113.2378
+      },
+      "address": "广州市荔湾区恩宁路127号"
+    },
+    {
+      "id": "gz-1200bookstore",
+      "category": "书店",
+      "city": "广州",
+      "title": "1200Bookstore：深夜仍亮着的那盏灯",
+      "location": "体育东路1200Bookstore",
+      "currentLocationLabel": "天河体育中心附近",
+      "distance": "260m",
+      "duration": "约20分钟",
+      "tags": [
+        "独立书店",
+        "城市夜读",
+        "文艺社群"
+      ],
+      "aiReason": "这是一家为城市留灯的书店。木质书架与暖黄台灯下，翻页声比车流更轻。适合在结束一天前，用一本书把城市噪音关在门外。",
+      "relatedWorks": "《广州阅志》/ 本地独立出版合辑",
+      "poeticCaption": "有些句子，只在深夜的书店里才肯现身。",
+      "route": [
+        "体育中心南门",
+        "1200Bookstore",
+        "天河南一路",
+        "花城广场"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "gz-haizhu",
+      "category": "散步",
+      "city": "广州",
+      "title": "海珠湿地：城市边缘的慢速呼吸",
+      "location": "海珠国家湿地公园",
+      "currentLocationLabel": "湿地北门附近",
+      "distance": "1.2km",
+      "duration": "约60分钟",
+      "tags": [
+        "自然散步",
+        "水鸟栖息",
+        "城市绿肺",
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "离开骑楼与高架，湿地用另一种节奏接纳你。栈道延伸进芦苇与水面，鹭鸟起落如标点。这是广州写给漫游者的一封绿色短笺。",
+      "relatedWorks": "林徽因《你是人间的四月天》意境",
+      "poeticCaption": "风从水面来，把心事一页页吹平。",
+      "route": [
+        "北门入口",
+        "观鸟栈道",
+        "海珠湖心亭",
+        "湿地出口"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+      "description": "城央万亩湿地，白鹭翔集，芦苇如诗。在广州最繁密的人声中，这里是最接近自然文学的空白处。",
+      "sourceUrls": [
+        "https://m.gz.bendibao.com/jingdian/"
+      ],
+      "coordinates": {
+        "lat": 23.077,
+        "lng": 113.3205
+      },
+      "address": "广州市海珠区新滘中路302号"
+    },
+    {
+      "id": "sz-nantou",
+      "category": "推荐",
+      "city": "深圳",
+      "title": "南头古城：千年城郭里的当代诗行",
+      "location": "南头古城历史文化街区",
+      "currentLocationLabel": "中山南街附近",
+      "distance": "180m",
+      "duration": "约50分钟",
+      "tags": [
+        "古城更新",
+        "文艺复合",
+        "深港记忆",
+        "文学相关遗迹",
+        "历史古城"
+      ],
+      "aiReason": "青砖与玻璃幕墙在此握手。旧城门下开着独立咖啡馆与小型画廊，深圳的速度在这里忽然慢下来——像一首被反复改写的当代诗。",
+      "relatedWorks": "《深圳人》/ 南头古城文献展",
+      "poeticCaption": "古城不语，却把故事交给了每一扇新开的窗。",
+      "route": [
+        "南门广场",
+        "中山东街",
+        "古城博物馆",
+        "叠园"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "1700年前的深圳郡治所在。在摩天楼的包围中，这座古城安静地守着珠江口最古老的文字记忆。",
+      "sourceUrls": [
+        "https://m.bendibao.com/jingdian/shennantougucheng/",
+        "https://www.nanshanmuseum.com/venue?id=43aeaf5e12fa45628dab856ef66742c8"
+      ],
+      "coordinates": {
+        "lat": 22.5393,
+        "lng": 113.9147
+      },
+      "address": "深圳市南山区南头街道南头古城内"
+    },
+    {
+      "id": "fs-ancienttown",
+      "category": "文学",
+      "city": "佛山",
+      "title": "岭南天地：骑楼下的市井诗学",
+      "location": "佛山岭南天地",
+      "currentLocationLabel": "祖庙路附近",
+      "distance": "350m",
+      "duration": "约40分钟",
+      "tags": [
+        "骑楼建筑",
+        "岭南文化",
+        "市井文学",
+        "电影拍摄地",
+        "历史街区"
+      ],
+      "aiReason": "镬耳墙与满洲窗之间，佛山把烟火气写成了散文。李小龙祖居旁的旧街，适合边走边读——读建筑，也读这座城市不张扬的骄傲。",
+      "relatedWorks": "康有为《大同书》/ 黄遵宪岭南诗",
+      "poeticCaption": "镬耳墙弯成一道句读，句号落在茶盏里。",
+      "route": [
+        "祖庙",
+        "岭南天地",
+        "简氏别墅",
+        "任围"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1549693578-d683be217e58?auto=format&fit=crop&w=800&q=80",
+      "description": "修缮一新的祖庙东华里古建筑群，老砖新生。镬耳屋檐下，时间以不同的速度流过每一条青石巷。",
+      "sourceUrls": [
+        "https://c.m.163.com/news/a/KC3EOL5M0514Q3T9.html"
+      ],
+      "coordinates": {
+        "lat": 23.0012,
+        "lng": 113.1247
+      },
+      "address": "广东省佛山市禅城区祖庙路"
+    },
+    {
+      "id": "zh-lovers-road",
+      "category": "电影",
+      "city": "珠海",
+      "title": "情侣路：海风吹过的胶片边缘",
+      "location": "珠海情侣路",
+      "currentLocationLabel": "香炉湾沙滩附近",
+      "distance": "450m",
+      "duration": "约55分钟",
+      "tags": [
+        "海滨漫步",
+        "电影感",
+        "渔女传说",
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "珠海渔女雕像望向无垠海面，情侣路像一条被海水冲洗过的胶片。傍晚时分，天光从蓝转金，每一步都像是电影长镜头的延续。",
+      "relatedWorks": "《珠海24小时》纪录片 / 本地独立短片",
+      "poeticCaption": "海把城市推远，又把心事推近。",
+      "route": [
+        "香炉湾",
+        "珠海渔女",
+        "城市阳台",
+        "野狸岛"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+      "description": "28公里的海岸线，珠海人叫它情侣路。落日时分在这里行走，城市与大海共同完成一首关于遥望的诗。",
+      "sourceUrls": [
+        "https://m.zh.bendibao.com/tour/lvyouditu/"
+      ],
+      "coordinates": {
+        "lat": 22.257,
+        "lng": 113.564
+      },
+      "address": "广东省珠海市香洲区情侣路（全长28公里）"
+    },
+    {
+      "id": "dg-keyuan",
+      "category": "文学",
+      "city": "东莞",
+      "title": "可园：岭南园林里的词牌小令",
+      "location": "东莞可园博物馆",
+      "currentLocationLabel": "可园路附近",
+      "distance": "290m",
+      "duration": "约30分钟",
+      "tags": [
+        "岭南园林",
+        "古典文学",
+        "诗画同源",
+        "文学相关遗迹",
+        "历史园林"
+      ],
+      "aiReason": "可园小巧却极精致，回廊曲折如词牌节奏。张敬修在此诗酒唱和，今日你走过的地方，曾是岭南文人最私密的灵感角落。",
+      "relatedWorks": "张敬修《可园诗钞》/ 岭南画派",
+      "poeticCaption": "一池秋水，盛得下半阙未填的词。",
+      "route": [
+        "可园入口",
+        "邀山阁",
+        "可轩",
+        "碧漪亭"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1598484469455-3016d0e5b6c0?auto=format&fit=crop&w=800&q=80",
+      "description": "清代粤中四大名园之一，居廉、居巢在此创立岭南画派新风。园中每块奇石，都曾是文人目送时光的坐标。",
+      "relatedPeople": [
+        "张敬修",
+        "居廉",
+        "居巢"
+      ],
+      "sourceUrls": [
+        "https://baike.baidu.com/item/%E4%B8%9C%E8%8E%9E%E5%8F%AF%E5%9B%AD/60275",
+        "https://m.dg.bendibao.com/dglvyou/ly144803.shtm"
+      ],
+      "coordinates": {
+        "lat": 23.046,
+        "lng": 113.75
+      },
+      "address": "广东省东莞市莞城可园路32号"
+    },
+    {
+      "id": "st-oldtown",
+      "category": "戏剧",
+      "city": "汕头",
+      "title": "小公园：骑楼圆环里的潮剧回响",
+      "location": "汕头小公园开埠区",
+      "currentLocationLabel": "中山纪念亭附近",
+      "distance": "220m",
+      "duration": "约45分钟",
+      "tags": [
+        "开埠历史",
+        "潮剧文化",
+        "南洋骑楼"
+      ],
+      "aiReason": "中山纪念亭居于骑楼圆环之心，像舞台中央的追光。潮剧唱腔从老茶楼里渗出，南洋骑楼带着海盐与番客书信的复杂气味。",
+      "relatedWorks": "潮剧《陈三五娘》/ 秦牧散文",
+      "poeticCaption": "圆环转一圈，故事就回到起点。",
+      "route": [
+        "中山纪念亭",
+        "安平路",
+        "国平路",
+        "外马路"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "gz-fangsuomuseum",
+      "category": "书店",
+      "city": "广州",
+      "title": "方所：地下空间里的精神飞地",
+      "location": "太古汇方所书店",
+      "currentLocationLabel": "太古汇附近",
+      "distance": "150m",
+      "duration": "约25分钟",
+      "tags": [
+        "复合文化空间",
+        "设计美学",
+        "思想沙龙",
+        "独立书店/书屋",
+        "独立书店"
+      ],
+      "aiReason": "方所不只是一间书店——它是地下空间里的精神飞地。工业风混凝土与精选文学并置，适合在都市中心短暂抽离，与一本陌生的书不期而遇。",
+      "relatedWorks": "《单读》/ 方所荐书清单",
+      "poeticCaption": "电梯向下，心却向远。",
+      "route": [
+        "太古汇入口",
+        "方所书店",
+        "太古汇艺术空间",
+        "天河路"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1524995998256-b4bf1e4d4e42?auto=format&fit=crop&w=800&q=80",
+      "description": "地下两千平方米的美学宇宙。书架与服装、建筑与设计共生，是广州最接近文学乌托邦的所在。",
+      "sourceUrls": [
+        "https://zh.wikipedia.org/zh-hans/%E6%96%B9%E6%89%80",
+        "https://fangsuo.com/"
+      ],
+      "coordinates": {
+        "lat": 23.1378,
+        "lng": 113.3265
+      },
+      "address": "广州市天河区天河路383号太古汇MU35号（负一楼）"
+    },
+    {
+      "id": "gz-baiyunshan",
+      "category": "散步",
+      "city": "广州",
+      "title": "白云山摩星岭：城市之上的云行",
+      "location": "白云山摩星岭",
+      "currentLocationLabel": "白云山南门附近",
+      "distance": "2.1km",
+      "duration": "约90分钟",
+      "tags": [
+        "登高望远",
+        "城市天际",
+        "自然疗愈"
+      ],
+      "aiReason": "从南门缓步而上，城市噪音逐渐被林鸟替代。摩星岭顶，广州天际线在云隙中展开——这是给漫游者最好的高度与距离。",
+      "relatedWorks": "屈大均《广东新语》山水篇",
+      "poeticCaption": "站在云的高度，才听得见风的语法。",
+      "route": [
+        "南门",
+        "能仁寺",
+        "山顶广场",
+        "摩星岭"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "gz-recommend-mix",
+      "category": "推荐",
+      "city": "广州",
+      "title": "沿江西路：珠江夜色的文学长廊",
+      "location": "广州沿江西路",
+      "currentLocationLabel": "爱群大厦附近",
+      "distance": "480m",
+      "duration": "约50分钟",
+      "tags": [
+        "珠江夜景",
+        "历史建筑",
+        "城市记忆"
+      ],
+      "aiReason": "爱群大厦、南方大厦、海关大楼——沿江西路是广州写给珠江的一排凝固诗行。华灯初上，江面倒映建筑轮廓，像一座可以步行的立体诗集。",
+      "relatedWorks": "李欧梵《上海摩登》广州篇 / 本地城市摄影集",
+      "poeticCaption": "江把灯影拉长，人也变得柔软。",
+      "route": [
+        "爱群大厦",
+        "南方大厦",
+        "海关博物馆",
+        "人民桥"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "gz-001",
+      "category": "文学",
+      "city": "广州",
+      "title": "广州鲁迅纪念馆",
+      "location": "广州鲁迅纪念馆",
+      "currentLocationLabel": "越秀区文明路215号",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学家故居",
+        "故居纪念馆"
+      ],
+      "aiReason": "鲁迅在广州期间创作了大量重要文章，见证了其思想转型的关键时期，是华南近代文学史的核心地标。",
+      "relatedWorks": "《朝花夕拾》 / 《野草》 / 《而已集》",
+      "poeticCaption": "1927年，鲁迅南下广州，在这座钟楼里完成了人生中最激烈的思想蜕变。百年古树环绕，文脉静静流淌。",
+      "route": [
+        "广州市越秀区文明路215号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "1927年，鲁迅南下广州，在这座钟楼里完成了人生中最激烈的思想蜕变。百年古树环绕，文脉静静流淌。",
+      "relatedPeople": [
+        "鲁迅"
+      ],
+      "sourceUrls": [
+        "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8663839.html",
+        "https://baike.baidu.com/item/%E5%B9%BF%E5%B7%9E%E9%B2%81%E8%BF%85%E7%BA%AA%E5%BF%B5%E9%A6%86/5637306"
+      ],
+      "coordinates": {
+        "lat": 23.1265,
+        "lng": 113.2775
+      },
+      "address": "广州市越秀区文明路215号"
+    },
+    {
+      "id": "gz-002",
+      "category": "文学",
+      "city": "广州",
+      "title": "白云楼鲁迅故居",
+      "location": "白云楼鲁迅故居",
+      "currentLocationLabel": "越秀区白云路7号",
+      "distance": "—",
+      "duration": "约30-45分钟",
+      "tags": [
+        "文学家故居",
+        "故居纪念馆"
+      ],
+      "aiReason": "省级文物保护单位，是鲁迅在广州居住时间最长的地方，与白云路的岁月记忆深度绑定。",
+      "relatedWorks": "《而已集》",
+      "poeticCaption": "1927年春，鲁迅与许广平曾在此共居半年。这栋旧楼见过最真实的他——深夜伏案，窗外白云如昔。",
+      "route": [
+        "广州市越秀区白云路7号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "1927年春，鲁迅与许广平曾在此共居半年。这栋旧楼见过最真实的他——深夜伏案，窗外白云如昔。",
+      "relatedPeople": [
+        "鲁迅"
+      ],
+      "sourceUrls": [
+        "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8663789.html"
+      ],
+      "coordinates": {
+        "lat": 23.131,
+        "lng": 113.2795
+      },
+      "address": "广州市越秀区白云路7号"
+    },
+    {
+      "id": "gz-004",
+      "category": "文学",
+      "city": "广州",
+      "title": "陈家祠（陈氏书院）",
+      "location": "陈家祠（陈氏书院）",
+      "currentLocationLabel": "荔湾区中山七路恩龙里34号",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史建筑"
+      ],
+      "aiReason": "岭南建筑艺术巅峰之作，承载着晚清广东宗族文化与民间叙事传统，是理解岭南文学土壤的关键空间。",
+      "relatedWorks": "",
+      "poeticCaption": "清末岭南最壮阔的集体创作——百工以砖雕木刻灰塑写下这部无字史诗，今日读来仍令人屏息。",
+      "route": [
+        "广州市荔湾区中山七路恩龙里34号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "清末岭南最壮阔的集体创作——百工以砖雕木刻灰塑写下这部无字史诗，今日读来仍令人屏息。",
+      "sourceUrls": [
+        "https://baike.baidu.com/item/%E9%99%88%E5%AE%B6%E7%A5%A0%E5%A0%82/4242579",
+        "http://www.lw.gov.cn/zjlw/lwdt/yzlw/content/post_9051669.html"
+      ],
+      "coordinates": {
+        "lat": 23.1268,
+        "lng": 113.2562
+      },
+      "address": "广州市荔湾区中山七路恩龙里34号"
+    },
+    {
+      "id": "gz-006",
+      "category": "电影",
+      "city": "广州",
+      "title": "永汉电影院旧址",
+      "location": "永汉电影院旧址",
+      "currentLocationLabel": "越秀区北京路186号",
+      "distance": "—",
+      "duration": "约30分钟",
+      "tags": [
+        "电影拍摄地",
+        "历史影院"
+      ],
+      "aiReason": "广州第五批历史建筑，是华南早期电影文化的重要物证，连接着骑楼街与近代都市娱乐史。",
+      "relatedWorks": "",
+      "poeticCaption": "1927年建成，见证了广州从无声到有声的光影蜕变。岭南怀旧风格的立面，是整条北京路最动人的回眸。",
+      "route": [
+        "广州市越秀区北京路186号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "1927年建成，见证了广州从无声到有声的光影蜕变。岭南怀旧风格的立面，是整条北京路最动人的回眸。",
+      "sourceUrls": [
+        "https://zh.wikipedia.org/zh-hans/%E6%B0%B8%E6%B1%89%E7%94%B5%E5%BD%B1%E9%99%A2",
+        "https://www.gz.gov.cn/zlgz/wlzx/tpxw/content/post_5948711.html"
+      ],
+      "coordinates": {
+        "lat": 23.1297,
+        "lng": 113.268
+      },
+      "address": "广州市越秀区北京路186号"
+    },
+    {
+      "id": "gz-008",
+      "category": "戏剧",
+      "city": "广州",
+      "title": "广州大剧院",
+      "location": "广州大剧院",
+      "currentLocationLabel": "天河区珠江新城珠江西路1号",
+      "distance": "—",
+      "duration": "约按演出",
+      "tags": [
+        "戏剧/剧场相关地点",
+        "现代剧院"
+      ],
+      "aiReason": "世界级建筑师设计的当代剧院，是广州表演艺术的旗舰地标，汇聚国内外顶尖戏剧演出。",
+      "relatedWorks": "",
+      "poeticCaption": "珠江水畔两块砾石的对话。扎哈·哈迪德以建筑书写了一首关于流动与力量的诗。",
+      "route": [
+        "广州市天河区珠江新城珠江西路1号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "珠江水畔两块砾石的对话。扎哈·哈迪德以建筑书写了一首关于流动与力量的诗。",
+      "relatedPeople": [
+        "扎哈·哈迪德"
+      ],
+      "sourceUrls": [
+        "https://ghzyj.gz.gov.cn/zwgk/ztzl/qgchfxcr/d21gqgchfxcr/xccl/content/post_9834651.html"
+      ],
+      "coordinates": {
+        "lat": 23.1217,
+        "lng": 113.3197
+      },
+      "address": "广州市天河区珠江新城珠江西路1号"
+    },
+    {
+      "id": "gz-009",
+      "category": "书店",
+      "city": "广州",
+      "title": "花城广场·广州图书馆",
+      "location": "花城广场·广州图书馆",
+      "currentLocationLabel": "天河区珠江新城花城大道与冼村路交汇处",
+      "distance": "—",
+      "duration": "约90-180分钟",
+      "tags": [
+        "文学相关景区",
+        "公共图书馆"
+      ],
+      "aiReason": "城市文化客厅，骑楼与岭南元素融入现代建筑，馆藏丰富，是广州公共文化生活的核心轴。",
+      "relatedWorks": "",
+      "poeticCaption": "以\"书籍叠摞\"为形，世界规模最大的城市图书馆之一。傍晚落日与小蛮腰同框，是阅读城市的最好角度。",
+      "route": [
+        "广州市天河区珠江新城花城大道与冼村路交汇处号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "以\"书籍叠摞\"为形，世界规模最大的城市图书馆之一。傍晚落日与小蛮腰同框，是阅读城市的最好角度。",
+      "sourceUrls": [
+        "https://ghzyj.gz.gov.cn/zwgk/ztzl/qgchfxcr/d21gqgchfxcr/xccl/content/post_9834651.html"
+      ],
+      "coordinates": {
+        "lat": 23.1205,
+        "lng": 113.3248
+      },
+      "address": "广州市天河区珠江新城花城大道与冼村路交汇处"
+    },
+    {
+      "id": "gz-010",
+      "category": "电影",
+      "city": "广州",
+      "title": "石室圣心大教堂",
+      "location": "石室圣心大教堂",
+      "currentLocationLabel": "越秀区一德路56号",
+      "distance": "—",
+      "duration": "约30-60分钟",
+      "tags": [
+        "电影拍摄地",
+        "历史建筑"
+      ],
+      "aiReason": "全国重点文物保护单位，哥特风格在岭南的孤例，是众多电影、电视剧取景的热门历史场所。",
+      "relatedWorks": "",
+      "poeticCaption": "全球四座全石哥特式教堂之一。彩色玫瑰窗将光切割成诗，无数影视剧曾在此寻找神圣与世俗的交界。",
+      "route": [
+        "广州市越秀区一德路56号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "全球四座全石哥特式教堂之一。彩色玫瑰窗将光切割成诗，无数影视剧曾在此寻找神圣与世俗的交界。",
+      "sourceUrls": [
+        "https://m.thepaper.cn/newsDetail_forward_31839367"
+      ],
+      "coordinates": {
+        "lat": 23.118,
+        "lng": 113.268
+      },
+      "address": "广州市越秀区一德路56号"
+    },
+    {
+      "id": "sz-001",
+      "category": "书店",
+      "city": "深圳",
+      "title": "旧天堂书店",
+      "location": "旧天堂书店",
+      "currentLocationLabel": "南山区华侨城创意园北区A5栋120号",
+      "distance": "—",
+      "duration": "约60-120分钟",
+      "tags": [
+        "独立书店/书屋",
+        "独立书店"
+      ],
+      "aiReason": "深圳独立文化精神的象征，将书店、唱片厂牌、演出场地融为一体，是深圳人文生活的精神锚点。",
+      "relatedWorks": "",
+      "poeticCaption": "黑胶唱片与诗集并排而立。这家从华强北出走的书店，在创意园里找到了最合适的呼吸方式。",
+      "route": [
+        "深圳市南山区华侨城创意园北区A5栋120号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "黑胶唱片与诗集并排而立。这家从华强北出走的书店，在创意园里找到了最合适的呼吸方式。",
+      "sourceUrls": [
+        "https://zhuanlan.zhihu.com/p/28919700",
+        "https://you.ctrip.com/shopping/shenzhen26/1372820-tuan.html"
+      ],
+      "coordinates": {
+        "lat": 22.5428,
+        "lng": 113.9997
+      },
+      "address": "深圳市南山区华侨城创意园北区A5栋120号"
+    },
+    {
+      "id": "sz-002",
+      "category": "书店",
+      "city": "深圳",
+      "title": "物质生活书吧",
+      "location": "物质生活书吧",
+      "currentLocationLabel": "福田区百花二路百花公寓1栋首层8号A",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "独立书店/书屋",
+        "独立书店"
+      ],
+      "aiReason": "深圳最早的独立书吧（2000年创立），曾获\"世界最具影响力人文书店\"，是深圳文化软实力的代表性符号。",
+      "relatedWorks": "《物质生活》",
+      "poeticCaption": "以杜拉斯命名，以书香立身。龙应台、白先勇都曾在这里开讲——深圳最老的那盏文学灯还亮着。",
+      "route": [
+        "深圳市福田区百花二路百花公寓1栋首层8号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "以杜拉斯命名，以书香立身。龙应台、白先勇都曾在这里开讲——深圳最老的那盏文学灯还亮着。",
+      "relatedPeople": [
+        "玛格丽特·杜拉斯"
+      ],
+      "sourceUrls": [
+        "https://zhuanlan.zhihu.com/p/28919700",
+        "https://sznews.com/news/content/2021-02/08/content_23962023.htm"
+      ],
+      "coordinates": {
+        "lat": 22.5576,
+        "lng": 114.0391
+      },
+      "address": "深圳市福田区百花二路百花公寓1栋首层8号A"
+    },
+    {
+      "id": "sz-003",
+      "category": "文学",
+      "city": "深圳",
+      "title": "深圳书城中心城",
+      "location": "深圳书城中心城",
+      "currentLocationLabel": "福田区福中一路2014号",
+      "distance": "—",
+      "duration": "约120-180分钟",
+      "tags": [
+        "文学相关景区",
+        "书城"
+      ],
+      "aiReason": "深圳阅读文化的旗舰工程，24小时书吧在此诞生——深圳是中国最早将书店纳入城市精神坐标的城市之一。",
+      "relatedWorks": "",
+      "poeticCaption": "世界单体经营面积最大的书城。深圳以一座城市的体量，向书与知识致敬。",
+      "route": [
+        "深圳市福田区福中一路2014号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "世界单体经营面积最大的书城。深圳以一座城市的体量，向书与知识致敬。",
+      "sourceUrls": [
+        "https://m.bendibao.com/show901980.html"
+      ],
+      "coordinates": {
+        "lat": 22.5494,
+        "lng": 114.0579
+      },
+      "address": "深圳市福田区福中一路2014号"
+    },
+    {
+      "id": "sz-004",
+      "category": "文学",
+      "city": "深圳",
+      "title": "华侨城创意园（OCT-LOFT）",
+      "location": "华侨城创意园（OCT-LOFT）",
+      "currentLocationLabel": "南山区华侨城创意园",
+      "distance": "—",
+      "duration": "约120-180分钟",
+      "tags": [
+        "文学相关景区",
+        "创意园区"
+      ],
+      "aiReason": "深圳版\"798\"，是独立出版、当代艺术、实验音乐在大湾区最重要的聚集地，文化创意密度极高。",
+      "relatedWorks": "",
+      "poeticCaption": "旧厂房蜕变为文艺生态系统。涂鸦墙、独立画廊、现场音乐，与旧天堂书店共同构成深圳的波西米亚内核。",
+      "route": [
+        "深圳市南山区华侨城创意园号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "旧厂房蜕变为文艺生态系统。涂鸦墙、独立画廊、现场音乐，与旧天堂书店共同构成深圳的波西米亚内核。",
+      "sourceUrls": [
+        "https://travel.qunar.com/p-oi7628130-huaqiaochengchuangyiwen"
+      ],
+      "coordinates": {
+        "lat": 22.5341,
+        "lng": 113.9983
+      },
+      "address": "深圳市南山区华侨城创意园"
+    },
+    {
+      "id": "sz-005",
+      "category": "戏剧",
+      "city": "深圳",
+      "title": "深圳大剧院",
+      "location": "深圳大剧院",
+      "currentLocationLabel": "罗湖区深南东路5005号",
+      "distance": "—",
+      "duration": "约按演出",
+      "tags": [
+        "戏剧/剧场相关地点",
+        "现代剧院"
+      ],
+      "aiReason": "深圳表演艺术的历史起点，是城市文化身份建构的重要场所，承载了几代深圳人的剧场记忆。",
+      "relatedWorks": "",
+      "poeticCaption": "深圳最早的大型综合剧院，见证了这座移民城市如何在三十年间，从无到有地长出自己的戏剧灵魂。",
+      "route": [
+        "深圳市罗湖区深南东路5005号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "深圳最早的大型综合剧院，见证了这座移民城市如何在三十年间，从无到有地长出自己的戏剧灵魂。",
+      "sourceUrls": [
+        "https://movie.douban.com/cinema/search/guangzhou/?district_id=130270"
+      ],
+      "coordinates": {
+        "lat": 22.5497,
+        "lng": 114.1217
+      },
+      "address": "深圳市罗湖区深南东路5005号"
+    },
+    {
+      "id": "fs-001",
+      "category": "文学",
+      "city": "佛山",
+      "title": "佛山祖庙·黄飞鸿纪念馆",
+      "location": "佛山祖庙·黄飞鸿纪念馆",
+      "currentLocationLabel": "佛山市禅城区祖庙路21号",
+      "distance": "—",
+      "duration": "约120-150分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史建筑"
+      ],
+      "aiReason": "全国重点文物保护单位，黄飞鸿形象是华人影视文学中最高频的岭南武侠符号，具有极强的文学辐射力。",
+      "relatedWorks": "《黄飞鸿》系列电影",
+      "poeticCaption": "北宋古庙与武侠传奇在此交叠。黄飞鸿的醒狮、叶问的咏春，早已成为岭南文化最响亮的叙事。",
+      "route": [
+        "广东省佛山市禅城区祖庙路21号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "北宋古庙与武侠传奇在此交叠。黄飞鸿的醒狮、叶问的咏春，早已成为岭南文化最响亮的叙事。",
+      "relatedPeople": [
+        "黄飞鸿",
+        "叶问"
+      ],
+      "sourceUrls": [
+        "https://www.iwenbo.fun/museum/3788.html",
+        "https://touch.travel.qunar.com/poi/5859055"
+      ],
+      "coordinates": {
+        "lat": 23.0027,
+        "lng": 113.1213
+      },
+      "address": "广东省佛山市禅城区祖庙路21号"
+    },
+    {
+      "id": "fs-002",
+      "category": "文学",
+      "city": "佛山",
+      "title": "李小龙祖居",
+      "location": "李小龙祖居",
+      "currentLocationLabel": "佛山市顺德区均安镇上村小龙巷12号",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学家故居",
+        "故居纪念馆"
+      ],
+      "aiReason": "李小龙是跨越电影、哲学、武术的文化巨人，其祖居是岭南名人故居中影响力最具国际辐射力的一处。",
+      "relatedWorks": "《唐山大兄》 / 《精武门》 / 《猛龙过江》",
+      "poeticCaption": "51平方米的青砖小屋，孕育了二十世纪最具全球影响力的中国文化符号。传奇从不需要太大的地方起步。",
+      "route": [
+        "广东省佛山市顺德区均安镇上村小龙巷12号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "51平方米的青砖小屋，孕育了二十世纪最具全球影响力的中国文化符号。传奇从不需要太大的地方起步。",
+      "relatedPeople": [
+        "李小龙"
+      ],
+      "sourceUrls": [
+        "https://baike.baidu.com/item/%E6%9D%8E%E5%B0%8F%E9%BE%99%E6%95%85%E5%B1%85/8028781",
+        "https://gs.ctrip.com/html5/you/sight/foshan207/1513626.html"
+      ],
+      "coordinates": {
+        "lat": 22.618,
+        "lng": 113.082
+      },
+      "address": "广东省佛山市顺德区均安镇上村小龙巷12号"
+    },
+    {
+      "id": "zh-001",
+      "category": "文学",
+      "city": "珠海",
+      "title": "苏曼殊故居",
+      "location": "苏曼殊故居",
+      "currentLocationLabel": "珠海市香洲区前山街道沥溪村苏家巷",
+      "distance": "—",
+      "duration": "约30-45分钟",
+      "tags": [
+        "文学家故居",
+        "故居纪念馆"
+      ],
+      "aiReason": "苏曼殊是中国近代最具传奇色彩的文学家之一，精通英法日梵语，翻译拜伦与雨果，是岭南文学的独特存在。",
+      "relatedWorks": "《断鸿零雁记》 / 《碎簪记》",
+      "poeticCaption": "半僧半俗的诗人，用四十平方米的故居，安放了一生的漂泊与哀愁。青砖平房，今日仍可聆听那首未完的诗。",
+      "route": [
+        "广东省珠海市香洲区前山街道沥溪村苏家巷号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "半僧半俗的诗人，用四十平方米的故居，安放了一生的漂泊与哀愁。青砖平房，今日仍可聆听那首未完的诗。",
+      "relatedPeople": [
+        "苏曼殊"
+      ],
+      "sourceUrls": [
+        "https://zh.wikipedia.org/zh-tw/%E8%8B%8F%E6%9B%BC%E6%AE%8A%E6%95%85%E5%B1%85",
+        "https://m.zh.bendibao.com/jingdian/sumanshuguju/content/"
+      ],
+      "coordinates": {
+        "lat": 22.4018,
+        "lng": 113.5324
+      },
+      "address": "广东省珠海市香洲区前山街道沥溪村苏家巷"
+    },
+    {
+      "id": "zh-002",
+      "category": "文学",
+      "city": "珠海",
+      "title": "唐家湾古镇",
+      "location": "唐家湾古镇",
+      "currentLocationLabel": "珠海市香洲区唐家湾镇",
+      "distance": "—",
+      "duration": "约120-180分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史古镇"
+      ],
+      "aiReason": "中国历史文化名镇，近代名人辈出，是珠海人文底蕴最为深厚的区域，也是理解近代岭南文化的重要入口。",
+      "relatedWorks": "",
+      "poeticCaption": "百年名人故里，岭南文化古镇。每条石板巷子都通向近代史的某个关键时刻。",
+      "route": [
+        "广东省珠海市香洲区唐家湾镇号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "百年名人故里，岭南文化古镇。每条石板巷子都通向近代史的某个关键时刻。",
+      "relatedPeople": [
+        "唐绍仪",
+        "唐廷枢"
+      ],
+      "sourceUrls": [
+        "https://zh.bendibao.com/tour/202447/94269.shtm",
+        "https://welcome.bnuzh.edu.cn/lzbsd/3749b79c3cfa4fc5bdcf02993d992b3d.htm"
+      ],
+      "coordinates": {
+        "lat": 22.3892,
+        "lng": 113.5908
+      },
+      "address": "广东省珠海市香洲区唐家湾镇"
+    },
+    {
+      "id": "zh-003",
+      "category": "电影",
+      "city": "珠海",
+      "title": "圆明新园（珠海圆明园）",
+      "location": "圆明新园（珠海圆明园）",
+      "currentLocationLabel": "珠海市香洲区兴建路1号",
+      "distance": "—",
+      "duration": "约120-180分钟",
+      "tags": [
+        "电影拍摄地",
+        "主题园区"
+      ],
+      "aiReason": "大型清代建筑复原场景，是华南地区重要的古装影视取景地，承载着大量历史题材影视作品的记忆。",
+      "relatedWorks": "",
+      "poeticCaption": "按1:1复建的清代皇家园林，历史剧组频繁借道。在南方的阳光里，北方的宫廷叙事别有异味。",
+      "route": [
+        "广东省珠海市香洲区兴建路1号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "按1:1复建的清代皇家园林，历史剧组频繁借道。在南方的阳光里，北方的宫廷叙事别有异味。",
+      "sourceUrls": [
+        "https://c.m.163.com/news/a/KC3EOL5M0514Q3T9.html"
+      ],
+      "coordinates": {
+        "lat": 22.2587,
+        "lng": 113.5283
+      },
+      "address": "广东省珠海市香洲区兴建路1号"
+    },
+    {
+      "id": "cz-001",
+      "category": "文学",
+      "city": "潮州",
+      "title": "韩文公祠（韩愈纪念馆）",
+      "location": "韩文公祠（韩愈纪念馆）",
+      "currentLocationLabel": "潮州市湘桥区东兴北路18号",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史祠庙"
+      ],
+      "aiReason": "中国现存历史最久的韩愈祠庙，全国重点文物保护单位。韩愈兴教育才的潮州岁月是中国文学史的重要章节。",
+      "relatedWorks": "《师说》 / 《进学解》 / 《左迁至蓝关示侄孙湘》",
+      "poeticCaption": "北宋始建，八百年文脉长流。韩愈以一纸谏佛骨表被贬至此，却以学问与人格，让潮州从此不同。",
+      "route": [
+        "广东省潮州市湘桥区东兴北路18号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "北宋始建，八百年文脉长流。韩愈以一纸谏佛骨表被贬至此，却以学问与人格，让潮州从此不同。",
+      "relatedPeople": [
+        "韩愈"
+      ],
+      "sourceUrls": [
+        "https://www.chaozhou.gov.cn/zjcz/czly/jqjd/content/post_3811936.html",
+        "https://baike.baidu.com/item/%E6%BD%AE%E5%B7%9E%E5%B8%82%E9%9F%A9%E6%84%88%E7%BA%AA%E5%BF%B5%E9%A6%86/53630741"
+      ],
+      "coordinates": {
+        "lat": 23.6683,
+        "lng": 116.6418
+      },
+      "address": "广东省潮州市湘桥区东兴北路18号"
+    },
+    {
+      "id": "cz-002",
+      "category": "文学",
+      "city": "潮州",
+      "title": "广济桥（湘子桥）",
+      "location": "广济桥（湘子桥）",
+      "currentLocationLabel": "潮州市湘桥区环城东路广济桥",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史桥梁"
+      ],
+      "aiReason": "中国四大古桥之一，全国重点文物保护单位，与韩湘子传说深度绑定，是潮州文化叙事最具辨识度的符号。",
+      "relatedWorks": "",
+      "poeticCaption": "十八梭船廿四洲，一座开合了八百年的古桥。入夜灯起，倒映韩江，民谣里的潮州从这里渡水而来。",
+      "route": [
+        "广东省潮州市湘桥区环城东路广济桥号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "十八梭船廿四洲，一座开合了八百年的古桥。入夜灯起，倒映韩江，民谣里的潮州从这里渡水而来。",
+      "relatedPeople": [
+        "韩湘子"
+      ],
+      "sourceUrls": [
+        "https://dfz.gd.gov.cn/zjgd/content/post_3058032.html",
+        "https://touch.travel.qunar.com/dist/poi/710777"
+      ],
+      "coordinates": {
+        "lat": 23.6617,
+        "lng": 116.6378
+      },
+      "address": "广东省潮州市湘桥区环城东路广济桥"
+    },
+    {
+      "id": "cz-003",
+      "category": "散步",
+      "city": "潮州",
+      "title": "潮州牌坊街",
+      "location": "潮州牌坊街",
+      "currentLocationLabel": "潮州市湘桥区太平路",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "全长近2公里的历史文化步道，串联开元寺、许驸马府等诸多文化遗址，是潮州城市文学叙事的主轴。",
+      "relatedWorks": "",
+      "poeticCaption": "二十三座石牌坊，一千九百四十八米的记忆走廊。每块石额刻的，是潮人关于忠孝节义的另一种文学。",
+      "route": [
+        "广东省潮州市湘桥区太平路号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "二十三座石牌坊，一千九百四十八米的记忆走廊。每块石额刻的，是潮人关于忠孝节义的另一种文学。",
+      "sourceUrls": [
+        "https://www.chaozhou.gov.cn/ywdt/czyw/content/post_3880940.html",
+        "https://gs.ctrip.com/html5/you/travels/2124540/4021039.html"
+      ],
+      "coordinates": {
+        "lat": 23.6603,
+        "lng": 116.6286
+      },
+      "address": "广东省潮州市湘桥区太平路"
+    },
+    {
+      "id": "cz-004",
+      "category": "文学",
+      "city": "潮州",
+      "title": "开元寺",
+      "location": "开元寺",
+      "currentLocationLabel": "潮州市湘桥区开元路32号",
+      "distance": "—",
+      "duration": "约45-60分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史寺庙"
+      ],
+      "aiReason": "广东现存规模最大的佛教寺院之一，唐开元年间建成，历代文人墨客题咏颇丰，是潮州文脉的精神圣地。",
+      "relatedWorks": "",
+      "poeticCaption": "唐代古刹，千年香火不绝。菩提树荫下，潮汕文人曾在此留下无数诗偈，佛音与文心互为注脚。",
+      "route": [
+        "广东省潮州市湘桥区开元路32号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "唐代古刹，千年香火不绝。菩提树荫下，潮汕文人曾在此留下无数诗偈，佛音与文心互为注脚。",
+      "sourceUrls": [
+        "https://you.ctrip.com/travels/467/3956860.html",
+        "https://www.chaozhou.gov.cn/ywdt/czyw/content/post_3880940.html"
+      ],
+      "coordinates": {
+        "lat": 23.6575,
+        "lng": 116.6248
+      },
+      "address": "广东省潮州市湘桥区开元路32号"
+    },
+    {
+      "id": "cz-005",
+      "category": "散步",
+      "city": "潮州",
+      "title": "潮州古城文学散步路线",
+      "location": "潮州古城文学散步路线",
+      "currentLocationLabel": "潮州市湘桥区古城区（开元寺→牌坊街→广济楼→广济",
+      "distance": "—",
+      "duration": "约180-240分钟",
+      "tags": [
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "潮州古城密度极高，1345处文物古迹串成天然文学步道，是感受中国古典文学与岭南文化融合的最佳路线。",
+      "relatedWorks": "《韩昌黎集》",
+      "poeticCaption": "从开元寺出发，穿牌坊街，登广济楼，走过浮桥，抵达韩山脚下。这是一条用脚步丈量的潮州文学史。",
+      "route": [
+        "广东省潮州市湘桥区古城区（开元寺→牌坊街→广济楼→广济桥→韩文公祠）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "从开元寺出发，穿牌坊街，登广济楼，走过浮桥，抵达韩山脚下。这是一条用脚步丈量的潮州文学史。",
+      "relatedPeople": [
+        "韩愈"
+      ],
+      "sourceUrls": [
+        "https://www.chaozhou.gov.cn/ywdt/czyw/content/post_3880940.html",
+        "https://www.mct.gov.cn/whzx/whyw/202010/t20201014_876391.htm"
+      ],
+      "coordinates": {
+        "lat": 23.66,
+        "lng": 116.632
+      },
+      "address": "广东省潮州市湘桥区古城区（开元寺→牌坊街→广济楼→广济桥→韩文公祠）"
+    },
+    {
+      "id": "gz-011",
+      "category": "文学",
+      "city": "广州",
+      "title": "广州农讲所旧址纪念馆",
+      "location": "广州农讲所旧址纪念馆",
+      "currentLocationLabel": "越秀区中山四路42号",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史遗址"
+      ],
+      "aiReason": "全国重点文物保护单位，是近代中国最重要的历史现场之一，与鲁迅纪念馆同处文明路文化轴，文学氛围浓郁。",
+      "relatedWorks": "《湖南农民运动考察报告》",
+      "poeticCaption": "番禺学宫旧址，革命与文学在此交汇。这是一处让人停下来，重新阅读二十世纪中国的地方。",
+      "route": [
+        "广州市越秀区中山四路42号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "番禺学宫旧址，革命与文学在此交汇。这是一处让人停下来，重新阅读二十世纪中国的地方。",
+      "relatedPeople": [
+        "毛泽东",
+        "彭湃"
+      ],
+      "sourceUrls": [
+        "https://baike.baidu.com/item/%E5%B9%BF%E5%B7%9E%E9%B2%81%E8%BF%85%E7%BA%AA%E5%BF%B5%E9%A6%86/5637306"
+      ],
+      "coordinates": {
+        "lat": 23.1247,
+        "lng": 113.2763
+      },
+      "address": "广州市越秀区中山四路42号"
+    },
+    {
+      "id": "gz-012",
+      "category": "文学",
+      "city": "广州",
+      "title": "越秀公园镇海楼（广州博物馆）",
+      "location": "越秀公园镇海楼（广州博物馆）",
+      "currentLocationLabel": "越秀区越秀山（越秀公园内）",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学相关景区",
+        "历史建筑"
+      ],
+      "aiReason": "广州现存最古老的大型建筑之一，历代文人登楼题咏不绝，是理解广州城市文学史的至高观察点。",
+      "relatedWorks": "",
+      "poeticCaption": "五岭以南，此楼最古。登楼俯瞰，两千年的广州城在晨雾中徐徐展开，如一部未完的长卷。",
+      "route": [
+        "广州市越秀区越秀山（越秀公园内）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "五岭以南，此楼最古。登楼俯瞰，两千年的广州城在晨雾中徐徐展开，如一部未完的长卷。",
+      "sourceUrls": [
+        "https://you.ctrip.com/travels/guangzhou152/4017329.html"
+      ],
+      "coordinates": {
+        "lat": 23.1372,
+        "lng": 113.2742
+      },
+      "address": "广州市越秀区越秀山（越秀公园内）"
+    },
+    {
+      "id": "gz-013",
+      "category": "戏剧",
+      "city": "广州",
+      "title": "广州文学艺术中心",
+      "location": "广州文学艺术中心",
+      "currentLocationLabel": "天河区珠江新城冼村路3号",
+      "distance": "—",
+      "duration": "约按演出",
+      "tags": [
+        "戏剧/剧场相关地点",
+        "文学机构"
+      ],
+      "aiReason": "广州官方文学机构的核心场所，定期举办高水平文学活动，是了解广东当代文学生态的重要窗口。",
+      "relatedWorks": "",
+      "poeticCaption": "广州作家协会的精神家园。文学讲座、新书发布、驻场写作，这里是岭南当代文学最活跃的毛细血管。",
+      "route": [
+        "广州市天河区珠江新城冼村路3号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "广州作家协会的精神家园。文学讲座、新书发布、驻场写作，这里是岭南当代文学最活跃的毛细血管。",
+      "sourceUrls": [
+        "https://www.gzwxb.gov.cn/context/contextId/200539"
+      ],
+      "coordinates": {
+        "lat": 23.1203,
+        "lng": 113.3167
+      },
+      "address": "广州市天河区珠江新城冼村路3号"
+    },
+    {
+      "id": "fs-004",
+      "category": "文学",
+      "city": "佛山",
+      "title": "南风古灶",
+      "location": "南风古灶",
+      "currentLocationLabel": "佛山市石湾镇石湾公园路2号",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史遗址"
+      ],
+      "aiReason": "中国四大名陶\"石湾陶\"的发源地，有500多年历史的活态文化遗产，是岭南民间艺术叙事的核心物证。",
+      "relatedWorks": "",
+      "poeticCaption": "五百年薪火相传，世界最古老的活态龙窑。陶艺师的双手，是岭南最古老的叙事语言。",
+      "route": [
+        "广东省佛山市石湾镇石湾公园路2号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "五百年薪火相传，世界最古老的活态龙窑。陶艺师的双手，是岭南最古老的叙事语言。",
+      "sourceUrls": [
+        "https://www.discovergreaterbayarea.com/eng/foshan.html"
+      ],
+      "coordinates": {
+        "lat": 23.0478,
+        "lng": 113.0947
+      },
+      "address": "广东省佛山市石湾镇石湾公园路2号"
+    },
+    {
+      "id": "sz-006",
+      "category": "书店",
+      "city": "深圳",
+      "title": "深圳欢乐海岸·覔书店",
+      "location": "深圳欢乐海岸·覔书店",
+      "currentLocationLabel": "南山区欢乐海岸购物中心",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "独立书店/书屋",
+        "独立书店"
+      ],
+      "aiReason": "深圳美学书店代表之一，依托欢乐海岸的地理优势，将阅读体验与滨海生活方式深度融合。",
+      "relatedWorks": "",
+      "poeticCaption": "书与海在这里相遇。覔书店将阅读变成一种滨海漫游，让书香混入南海的咸湿风里。",
+      "route": [
+        "深圳市南山区欢乐海岸购物中心号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "书与海在这里相遇。覔书店将阅读变成一种滨海漫游，让书香混入南海的咸湿风里。",
+      "sourceUrls": [
+        "https://sznews.com/news/content/2021-02/08/content_23962023.htm"
+      ],
+      "coordinates": {
+        "lat": 22.5203,
+        "lng": 113.9739
+      },
+      "address": "深圳市南山区欢乐海岸购物中心"
+    },
+    {
+      "id": "gz-014",
+      "category": "文学",
+      "city": "广州",
+      "title": "许广平故居",
+      "location": "许广平故居",
+      "currentLocationLabel": "越秀区高第街许地巷33号",
+      "distance": "—",
+      "duration": "约30-45分钟",
+      "tags": [
+        "文学家故居",
+        "故居纪念馆"
+      ],
+      "aiReason": "许广平是中国现代文学史不可或缺的女性角色，其故居与北京路文化轴形成珍贵的文学空间连接。",
+      "relatedWorks": "《欣慰的纪念》 / 《鲁迅回忆录》",
+      "poeticCaption": "鲁迅伴侣许广平的出生之地，深藏在北京路旁的许地巷中。故居低调，情意深长。",
+      "route": [
+        "广州市越秀区高第街许地巷33号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "鲁迅伴侣许广平的出生之地，深藏在北京路旁的许地巷中。故居低调，情意深长。",
+      "relatedPeople": [
+        "许广平",
+        "鲁迅"
+      ],
+      "sourceUrls": [
+        "https://m.gz.bendibao.com/jingdian/xuguangpingguju/"
+      ],
+      "coordinates": {
+        "lat": 23.1281,
+        "lng": 113.2671
+      },
+      "address": "广州市越秀区高第街许地巷33号"
+    },
+    {
+      "id": "gz-015",
+      "category": "文学",
+      "city": "广州",
+      "title": "三家巷博物馆（欧阳山旧居）",
+      "location": "三家巷博物馆（欧阳山旧居）",
+      "currentLocationLabel": "越秀区惠吉东路21号",
+      "distance": "—",
+      "duration": "约45-60分钟",
+      "tags": [
+        "文学家故居",
+        "故居纪念馆"
+      ],
+      "aiReason": "《三家巷》是岭南文学最具代表性的长篇小说，影响跨越60年，是广州文学地理的核心坐标之一。",
+      "relatedWorks": "《三家巷》 / 《苦斗》",
+      "poeticCaption": "欧阳山笔下的西关往事从这里开始。走进惠吉东，仿佛翻开那部关于广州的二十世纪长卷。",
+      "route": [
+        "广州市越秀区惠吉东路21号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "欧阳山笔下的西关往事从这里开始。走进惠吉东，仿佛翻开那部关于广州的二十世纪长卷。",
+      "relatedPeople": [
+        "欧阳山"
+      ],
+      "sourceUrls": [
+        "https://www.ycwb.com/2024-09/30/content_52961792.htm"
+      ],
+      "coordinates": {
+        "lat": 23.1322,
+        "lng": 113.2688
+      },
+      "address": "广州市越秀区惠吉东路21号"
+    },
+    {
+      "id": "gz-017",
+      "category": "书店",
+      "city": "广州",
+      "title": "广东省立中山图书馆",
+      "location": "广东省立中山图书馆",
+      "currentLocationLabel": "越秀区文明路213号",
+      "distance": "—",
+      "duration": "约60-180分钟",
+      "tags": [
+        "文学相关景区",
+        "公共图书馆"
+      ],
+      "aiReason": "广东省最大的省级公共图书馆，馆藏珍贵古籍与现代文献，是广州文学研究最重要的公共资源平台。",
+      "relatedWorks": "",
+      "poeticCaption": "百年公立图书馆，与鲁迅纪念馆比邻而居。这里收藏的不只是书，还有广东文脉的记忆与骄傲。",
+      "route": [
+        "广州市越秀区文明路213号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "百年公立图书馆，与鲁迅纪念馆比邻而居。这里收藏的不只是书，还有广东文脉的记忆与骄傲。",
+      "sourceUrls": [
+        "https://you.ctrip.com/sight/guangzhou152/6805.html"
+      ],
+      "coordinates": {
+        "lat": 23.1271,
+        "lng": 113.2791
+      },
+      "address": "广州市越秀区文明路213号"
+    },
+    {
+      "id": "gz-018",
+      "category": "文学",
+      "city": "广州",
+      "title": "广州艺术博物院（原美术馆）",
+      "location": "广州艺术博物院（原美术馆）",
+      "currentLocationLabel": "越秀区麓湖路13号",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学相关景区",
+        "艺术场馆"
+      ],
+      "aiReason": "岭南画派是中国近现代美术的重要流派，其视觉叙事与岭南文学同根同源，互为映照。",
+      "relatedWorks": "",
+      "poeticCaption": "岭南画派的精神殿堂。关山月的松与黎雄才的山，在这里构成岭南艺文叙事最磅礴的段落。",
+      "route": [
+        "广州市越秀区麓湖路13号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "岭南画派的精神殿堂。关山月的松与黎雄才的山，在这里构成岭南艺文叙事最磅礴的段落。",
+      "relatedPeople": [
+        "关山月",
+        "黎雄才"
+      ],
+      "sourceUrls": [
+        "https://www.gz.gov.cn/zlgz/gzly/wzgz/wbcg/content/post_9589231.html"
+      ],
+      "coordinates": {
+        "lat": 23.1368,
+        "lng": 113.2735
+      },
+      "address": "广州市越秀区麓湖路13号"
+    },
+    {
+      "id": "gz-019",
+      "category": "戏剧",
+      "city": "广州",
+      "title": "广州话剧艺术中心",
+      "location": "广州话剧艺术中心",
+      "currentLocationLabel": "天河区东莞庄路文体路1号",
+      "distance": "—",
+      "duration": "约按演出",
+      "tags": [
+        "戏剧/剧场相关地点",
+        "现代剧院"
+      ],
+      "aiReason": "广州话剧艺术中心是华南地区最重要的话剧创作与演出机构，代表着广州当代剧场文学的核心力量。",
+      "relatedWorks": "",
+      "poeticCaption": "广州话剧的大本营。这里每年孕育的新作品，是这座城市对当代生活最真实的文学回应。",
+      "route": [
+        "广州市天河区东莞庄路文体路1号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "广州话剧的大本营。这里每年孕育的新作品，是这座城市对当代生活最真实的文学回应。",
+      "sourceUrls": [
+        "https://www.gz.gov.cn/zlgz/whgz/content/post_8067980.html"
+      ],
+      "coordinates": {
+        "lat": 23.1217,
+        "lng": 113.3152
+      },
+      "address": "广州市天河区东莞庄路文体路1号"
+    },
+    {
+      "id": "gz-020",
+      "category": "文学",
+      "city": "广州",
+      "title": "广州塔（小蛮腰）观景台",
+      "location": "广州塔（小蛮腰）观景台",
+      "currentLocationLabel": "海珠区赤岗塔附近阅江西路222号",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关景区",
+        "城市地标"
+      ],
+      "aiReason": "广州最具辨识度的现代地标，提供俯瞰全城的视角，与花城广场、珠江构成广州城市叙事的当代核心轴。",
+      "relatedWorks": "",
+      "poeticCaption": "600米处俯瞰珠江，城市成为一首你可以目视全貌的诗。登塔，是阅读广州最高效的方式。",
+      "route": [
+        "广州市海珠区赤岗塔附近阅江西路222号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "600米处俯瞰珠江，城市成为一首你可以目视全貌的诗。登塔，是阅读广州最高效的方式。",
+      "sourceUrls": [
+        "https://you.ctrip.com/travels/guangzhou152/4017329.html"
+      ],
+      "coordinates": {
+        "lat": 23.1067,
+        "lng": 113.3247
+      },
+      "address": "广州市海珠区赤岗塔附近阅江西路222号"
+    },
+    {
+      "id": "gz-022",
+      "category": "文学",
+      "city": "广州",
+      "title": "南越王博物院",
+      "location": "南越王博物院",
+      "currentLocationLabel": "越秀区解放北路867号",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史遗址"
+      ],
+      "aiReason": "西汉南越王墓是20世纪中国最重要的考古发现之一，是理解岭南文明起源与古典文学土壤的关键地标。",
+      "relatedWorks": "",
+      "poeticCaption": "两千年前南越国的宫苑在此重现地表。金缕玉衣、铜熏炉——每一件文物都是岭南最古老的叙事者。",
+      "route": [
+        "广州市越秀区解放北路867号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "两千年前南越国的宫苑在此重现地表。金缕玉衣、铜熏炉——每一件文物都是岭南最古老的叙事者。",
+      "sourceUrls": [
+        "https://www.gz.gov.cn/zlgz/gzly/wzgz/wbcg/content/post_9589231.html"
+      ],
+      "coordinates": {
+        "lat": 23.1368,
+        "lng": 113.2575
+      },
+      "address": "广州市越秀区解放北路867号"
+    },
+    {
+      "id": "gz-023",
+      "category": "散步",
+      "city": "广州",
+      "title": "广州旧城文学散步：越秀南路至北京路",
+      "location": "广州旧城文学散步：越秀南路至北京路",
+      "currentLocationLabel": "越秀区越秀南路（起）至北京路（终）",
+      "distance": "—",
+      "duration": "约120-150分钟",
+      "tags": [
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "越秀区是广州历史文化密度最高的区域，这条路线将南越国、明代城墙、近代文学场所串联成完整的文学叙事链。",
+      "relatedWorks": "《三家巷》 / 《朝花夕拾》",
+      "poeticCaption": "从南越国遗址到鲁迅故居，从农讲所到骑楼老街——这是一条穿越两千年的广州文学时光隧道。",
+      "route": [
+        "广州市越秀区越秀南路（起）至北京路（终）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "从南越国遗址到鲁迅故居，从农讲所到骑楼老街——这是一条穿越两千年的广州文学时光隧道。",
+      "relatedPeople": [
+        "鲁迅",
+        "欧阳山"
+      ],
+      "sourceUrls": [
+        "https://ghzyj.gz.gov.cn/zwgk/ztzl/qgchfxcr/d21gqgchfxcr/xccl/content/post_9834651.html"
+      ],
+      "coordinates": {
+        "lat": 23.128,
+        "lng": 113.268
+      },
+      "address": "广州市越秀区越秀南路（起）至北京路（终）"
+    },
+    {
+      "id": "sz-007",
+      "category": "文学",
+      "city": "深圳",
+      "title": "关山月美术馆",
+      "location": "关山月美术馆",
+      "currentLocationLabel": "福田区红荔路6026号",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关景区",
+        "艺术场馆"
+      ],
+      "aiReason": "以关山月命名的城市美术馆，是深圳最重要的公共艺术机构，承接着岭南绘画传统与当代艺术的对话空间。",
+      "relatedWorks": "",
+      "poeticCaption": "莲花山南麓，岭南画魂长驻于此。关山月的山水让深圳这座年轻城市，多了一重古典文人的呼吸。",
+      "route": [
+        "深圳市福田区红荔路6026号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "莲花山南麓，岭南画魂长驻于此。关山月的山水让深圳这座年轻城市，多了一重古典文人的呼吸。",
+      "relatedPeople": [
+        "关山月"
+      ],
+      "sourceUrls": [
+        "http://sz.bendibao.com/tour/201583/ly716663.html",
+        "https://m.bendibao.com/show716697.html"
+      ],
+      "coordinates": {
+        "lat": 22.5538,
+        "lng": 114.0567
+      },
+      "address": "深圳市福田区红荔路6026号"
+    },
+    {
+      "id": "sz-009",
+      "category": "戏剧",
+      "city": "深圳",
+      "title": "坪山大剧院",
+      "location": "坪山大剧院",
+      "currentLocationLabel": "坪山区坪山街道六和社区荷康路",
+      "distance": "—",
+      "duration": "约按演出",
+      "tags": [
+        "戏剧/剧场相关地点",
+        "现代剧院"
+      ],
+      "aiReason": "坪山大剧院是深圳最具野心的新剧场，1200座大剧场+260座黑匣子，是深圳戏剧新势力的代表性空间。",
+      "relatedWorks": "",
+      "poeticCaption": "东部山谷里的黑匣子剧场。建筑外表极简，内部却容纳了深圳最具实验精神的剧场语言。",
+      "route": [
+        "深圳市坪山区坪山街道六和社区荷康路号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "东部山谷里的黑匣子剧场。建筑外表极简，内部却容纳了深圳最具实验精神的剧场语言。",
+      "sourceUrls": [
+        "https://m.bendibao.com/show859404.html"
+      ],
+      "coordinates": {
+        "lat": 22.6868,
+        "lng": 114.3477
+      },
+      "address": "深圳市坪山区坪山街道六和社区荷康路"
+    },
+    {
+      "id": "sz-010",
+      "category": "书店",
+      "city": "深圳",
+      "title": "漫卷书生活（坪山文化聚落）",
+      "location": "漫卷书生活（坪山文化聚落）",
+      "currentLocationLabel": "坪山区坪山街道六和社区荷康路（坪山文化聚落北区）",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "独立书店/书屋",
+        "独立书店"
+      ],
+      "aiReason": "坪山文化聚落是深圳东部最重要的文化综合体，漫卷书生活是其核心书店，以\"书+X\"的跨界方式重新定义书店。",
+      "relatedWorks": "",
+      "poeticCaption": "东部山区里的城市书房。书架与山色互为背景，在深圳最慢的角落，阅读有了不同的重量。",
+      "route": [
+        "深圳市坪山区坪山街道六和社区荷康路（坪山文化聚落北区）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "东部山区里的城市书房。书架与山色互为背景，在深圳最慢的角落，阅读有了不同的重量。",
+      "sourceUrls": [
+        "https://www.sznews.com/news/content/2025-02/18/content_31468741.htm"
+      ],
+      "coordinates": {
+        "lat": 22.687,
+        "lng": 114.3455
+      },
+      "address": "深圳市坪山区坪山街道六和社区荷康路（坪山文化聚落北区）"
+    },
+    {
+      "id": "sz-011",
+      "category": "文学",
+      "city": "深圳",
+      "title": "深圳当代艺术与城市规划馆",
+      "location": "深圳当代艺术与城市规划馆",
+      "currentLocationLabel": "福田区市民中心B区深南大道与民田路交叉口",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学相关景区",
+        "艺术场馆"
+      ],
+      "aiReason": "扎哈·哈迪德事务所设计，是深圳最重要的当代艺术展览机构，是深圳当代文化叙事的重要生产地。",
+      "relatedWorks": "",
+      "poeticCaption": "未来城市的草稿在这里展开。MOCAPE以建筑本身宣示：深圳是一座始终在书写自己的城市。",
+      "route": [
+        "深圳市福田区市民中心B区深南大道与民田路交叉口号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "未来城市的草稿在这里展开。MOCAPE以建筑本身宣示：深圳是一座始终在书写自己的城市。",
+      "sourceUrls": [
+        "https://m.thepaper.cn/newsDetail_forward_29355065"
+      ],
+      "coordinates": {
+        "lat": 22.5488,
+        "lng": 114.0606
+      },
+      "address": "深圳市福田区市民中心B区深南大道与民田路交叉口"
+    },
+    {
+      "id": "sz-012",
+      "category": "散步",
+      "city": "深圳",
+      "title": "深圳中英街",
+      "location": "深圳中英街",
+      "currentLocationLabel": "盐田区沙头角中英街",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史街区"
+      ],
+      "aiReason": "历史上中英两国边界线的物理空间，具有极强的历史叙事性，是近代史文学创作的天然素材场。",
+      "relatedWorks": "",
+      "poeticCaption": "一街两制，界碑无语。这条百米长街，承载的历史厚度超过了许多城市的全部。",
+      "route": [
+        "深圳市盐田区沙头角中英街号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "一街两制，界碑无语。这条百米长街，承载的历史厚度超过了许多城市的全部。",
+      "sourceUrls": [
+        "https://5条打卡线路，带你走进影视里的大湾区｜遛湾__南方+_南方plus"
+      ],
+      "coordinates": {
+        "lat": 22.5367,
+        "lng": 114.2833
+      },
+      "address": "深圳市盐田区沙头角中英街"
+    },
+    {
+      "id": "sz-013",
+      "category": "书店",
+      "city": "深圳",
+      "title": "简阅书店",
+      "location": "简阅书店",
+      "currentLocationLabel": "南山区南头街道万力工业区A1栋简阅大楼1楼",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "独立书店/书屋",
+        "独立书店"
+      ],
+      "aiReason": "将旧工业建筑改造为书店的典型案例，体现深圳城市更新语境下的文化再生，是深圳独立书店生态的重要组成。",
+      "relatedWorks": "",
+      "poeticCaption": "藏在工厂楼里的秘密图书馆。工业区的粗粝与书香的柔软在这里奇异共存，是深圳最反差的阅读空间。",
+      "route": [
+        "深圳市南山区南头街道万力工业区A1栋简阅大楼1楼号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "藏在工厂楼里的秘密图书馆。工业区的粗粝与书香的柔软在这里奇异共存，是深圳最反差的阅读空间。",
+      "sourceUrls": [
+        "https://www.sznews.com/news/content/mb/2022-12/12/content_25513632.htm"
+      ],
+      "coordinates": {
+        "lat": 22.531,
+        "lng": 113.9186
+      },
+      "address": "深圳市南山区南头街道万力工业区A1栋简阅大楼1楼"
+    },
+    {
+      "id": "sz-014",
+      "category": "散步",
+      "city": "深圳",
+      "title": "深圳湾公园文学散步路线",
+      "location": "深圳湾公园文学散步路线",
+      "currentLocationLabel": "南山区深圳湾公园（望海路沿线）",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "深圳最美的城市线性公园，对岸是香港，风景本身就是深圳独特地缘叙事的最好注脚。",
+      "relatedWorks": "",
+      "poeticCaption": "8.8公里的海湾栈道，香港在对面，候鸟在头顶。深圳最辽阔的沉默，也是最辽阔的文学留白。",
+      "route": [
+        "深圳市南山区深圳湾公园（望海路沿线）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "8.8公里的海湾栈道，香港在对面，候鸟在头顶。深圳最辽阔的沉默，也是最辽阔的文学留白。",
+      "sourceUrls": [
+        "https://m.thepaper.cn/newsDetail_forward_30821537"
+      ],
+      "coordinates": {
+        "lat": 22.5037,
+        "lng": 113.9578
+      },
+      "address": "深圳市南山区深圳湾公园（望海路沿线）"
+    },
+    {
+      "id": "sz-015",
+      "category": "文学",
+      "city": "深圳",
+      "title": "大芬油画村",
+      "location": "大芬油画村",
+      "currentLocationLabel": "龙岗区布吉街道大芬村",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学相关景区",
+        "艺术聚落"
+      ],
+      "aiReason": "大芬村是全球油画复制品重要产地，也是深圳移民城市文化叙事的极佳样本，多部纪录片曾在此取景。",
+      "relatedWorks": "",
+      "poeticCaption": "世界最大的商业油画生产基地，却藏着一个关于移民、劳动与艺术梦想的庞大叙事。",
+      "route": [
+        "深圳市龙岗区布吉街道大芬村号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "世界最大的商业油画生产基地，却藏着一个关于移民、劳动与艺术梦想的庞大叙事。",
+      "sourceUrls": [
+        "https://www.maigoo.com/top/419227.html"
+      ],
+      "coordinates": {
+        "lat": 22.585,
+        "lng": 114.1173
+      },
+      "address": "深圳市龙岗区布吉街道大芬村"
+    },
+    {
+      "id": "sz-016",
+      "category": "文学",
+      "city": "深圳",
+      "title": "深圳市坪山美术馆",
+      "location": "深圳市坪山美术馆",
+      "currentLocationLabel": "坪山区坪山街道六和社区荷康路（坪山文化聚落）",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关景区",
+        "艺术场馆"
+      ],
+      "aiReason": "坪山美术馆与大剧院、书城共同构成深圳东部文化新高地，是深圳当代艺术版图向东延伸的重要节点。",
+      "relatedWorks": "",
+      "poeticCaption": "坪山文化聚落的艺术心脏。每一次展览都是一次文字与图像之间的边界实验。",
+      "route": [
+        "深圳市坪山区坪山街道六和社区荷康路（坪山文化聚落）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "坪山文化聚落的艺术心脏。每一次展览都是一次文字与图像之间的边界实验。",
+      "sourceUrls": [
+        "https://www.sznews.com/news/content/2025-02/18/content_31468741.htm"
+      ],
+      "coordinates": {
+        "lat": 22.6875,
+        "lng": 114.346
+      },
+      "address": "深圳市坪山区坪山街道六和社区荷康路（坪山文化聚落）"
+    },
+    {
+      "id": "sz-017",
+      "category": "书店",
+      "city": "深圳",
+      "title": "深圳图书馆北馆",
+      "location": "深圳图书馆北馆",
+      "currentLocationLabel": "福田区福中一路2006号",
+      "distance": "—",
+      "duration": "约60-180分钟",
+      "tags": [
+        "文学相关景区",
+        "公共图书馆"
+      ],
+      "aiReason": "深圳是全国人均购书量最高的城市之一，图书馆体系是其文化自信的制度性象征，北馆是其核心旗舰。",
+      "relatedWorks": "",
+      "poeticCaption": "与书城相望，以阅读定义城市。深圳以全国最高的人均购书量，回应了这座图书馆存在的意义。",
+      "route": [
+        "深圳市福田区福中一路2006号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "与书城相望，以阅读定义城市。深圳以全国最高的人均购书量，回应了这座图书馆存在的意义。",
+      "sourceUrls": [
+        "https://m.bendibao.com/show901980.html"
+      ],
+      "coordinates": {
+        "lat": 22.5518,
+        "lng": 114.0595
+      },
+      "address": "深圳市福田区福中一路2006号"
+    },
+    {
+      "id": "sz-018",
+      "category": "散步",
+      "city": "深圳",
+      "title": "东门老街",
+      "location": "东门老街",
+      "currentLocationLabel": "罗湖区东门步行街",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史街区"
+      ],
+      "aiReason": "东门老街是深圳历史最悠久的商业区，记录了特区建设的草创岁月，是深圳城市文学记忆最密集的地带之一。",
+      "relatedWorks": "",
+      "poeticCaption": "深圳最老的商业街，见证了这座城市从边境小镇到国际都会的四十年蜕变。每一块旧招牌都是一首回忆录。",
+      "route": [
+        "深圳市罗湖区东门步行街号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "深圳最老的商业街，见证了这座城市从边境小镇到国际都会的四十年蜕变。每一块旧招牌都是一首回忆录。",
+      "sourceUrls": [
+        "https://5条打卡线路，带你走进影视里的大湾区｜遛湾__南方+_南方plus"
+      ],
+      "coordinates": {
+        "lat": 22.5488,
+        "lng": 114.1158
+      },
+      "address": "深圳市罗湖区东门步行街"
+    },
+    {
+      "id": "sz-019",
+      "category": "文学",
+      "city": "深圳",
+      "title": "招商局蛇口工业区历史博物馆",
+      "location": "招商局蛇口工业区历史博物馆",
+      "currentLocationLabel": "南山区蛇口工业路109号招商局广场",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史遗址"
+      ],
+      "aiReason": "蛇口是中国改革开放的精神原点，招商局蛇口工业区的历史是深圳城市文学绕不开的核心叙事母题。",
+      "relatedWorks": "",
+      "poeticCaption": "\"时间就是金钱\"的标语从这里喊出。这是中国改革开放最初的思想现场，也是深圳文学中出现频率最…",
+      "route": [
+        "深圳市南山区蛇口工业路109号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "\"时间就是金钱\"的标语从这里喊出。这是中国改革开放最初的思想现场，也是深圳文学中出现频率最高的地标。",
+      "sourceUrls": [
+        "https://m.bendibao.com/show741456.html"
+      ],
+      "coordinates": {
+        "lat": 22.4847,
+        "lng": 113.9063
+      },
+      "address": "深圳市南山区蛇口工业路109号招商局广场"
+    },
+    {
+      "id": "sz-020",
+      "category": "文学",
+      "city": "深圳",
+      "title": "深圳欢乐海岸OPENMall",
+      "location": "深圳欢乐海岸OPENMall",
+      "currentLocationLabel": "南山区白石路33号",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关景区",
+        "城市文化空间"
+      ],
+      "aiReason": "欢乐海岸是深圳南山区综合文化休闲地标，汇聚书店、艺术、自然场景，是深圳创意阶层生活方式的代表性场所。",
+      "relatedWorks": "",
+      "poeticCaption": "深湾的黄昏是一首写给深圳的情书。滨海步道、艺术装置与独立书店并肩而立，是深圳生活美学的典型切片。",
+      "route": [
+        "深圳市南山区白石路33号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "深湾的黄昏是一首写给深圳的情书。滨海步道、艺术装置与独立书店并肩而立，是深圳生活美学的典型切片。",
+      "sourceUrls": [
+        "https://sznews.com/news/content/2021-02/08/content_23962023.htm"
+      ],
+      "coordinates": {
+        "lat": 22.5203,
+        "lng": 113.9739
+      },
+      "address": "深圳市南山区白石路33号"
+    },
+    {
+      "id": "sz-021",
+      "category": "戏剧",
+      "city": "深圳",
+      "title": "深圳音乐厅",
+      "location": "深圳音乐厅",
+      "currentLocationLabel": "福田区福中一路2016号",
+      "distance": "—",
+      "duration": "约按演出",
+      "tags": [
+        "戏剧/剧场相关地点",
+        "现代剧院"
+      ],
+      "aiReason": "矶崎新设计，与广州大剧院同为大湾区最重要的当代演艺建筑，是深圳高雅艺术生活的核心场所。",
+      "relatedWorks": "",
+      "poeticCaption": "汉斯·夏隆精神的延续。音乐厅的葡萄园式设计让每个座位都与舞台等距，像一种关于平等聆听的文学宣言。",
+      "route": [
+        "深圳市福田区福中一路2016号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "汉斯·夏隆精神的延续。音乐厅的葡萄园式设计让每个座位都与舞台等距，像一种关于平等聆听的文学宣言。",
+      "sourceUrls": [
+        "https://m.thepaper.cn/newsDetail_forward_29355065"
+      ],
+      "coordinates": {
+        "lat": 22.553,
+        "lng": 114.0579
+      },
+      "address": "深圳市福田区福中一路2016号"
+    },
+    {
+      "id": "fs-005",
+      "category": "文学",
+      "city": "佛山",
+      "title": "梁园",
+      "location": "梁园",
+      "currentLocationLabel": "禅城区松风路先锋古道93号",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史园林"
+      ],
+      "aiReason": "岭南园林是岭南文人文化的空间载体，梁园的诗书画印传统与文学创作深度融合，是佛山文脉的精华所在。",
+      "relatedWorks": "",
+      "poeticCaption": "清代粤中四大名园之一。回廊曲折，奇石林立——梁氏兄弟以园造诗，留下岭南文人最雅致的一种活法。",
+      "route": [
+        "佛山市禅城区松风路先锋古道93号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "清代粤中四大名园之一。回廊曲折，奇石林立——梁氏兄弟以园造诗，留下岭南文人最雅致的一种活法。",
+      "relatedPeople": [
+        "梁蔼如",
+        "梁九图"
+      ],
+      "sourceUrls": [
+        "https://m.fs.bendibao.com/tour/103373.shtm",
+        "https://gs.ctrip.com/html5/you/sight/foshan207/23205.html"
+      ],
+      "coordinates": {
+        "lat": 23.0115,
+        "lng": 113.1162
+      },
+      "address": "佛山市禅城区松风路先锋古道93号"
+    },
+    {
+      "id": "fs-006",
+      "category": "文学",
+      "city": "佛山",
+      "title": "康有为故居（延香老屋）",
+      "location": "康有为故居（延香老屋）",
+      "currentLocationLabel": "南海区丹灶镇银河社区苏村",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学家故居",
+        "故居纪念馆"
+      ],
+      "aiReason": "康有为是中国近代最重要的思想家与改革者之一，延香老屋是其思想原点，全国重点文物保护单位。",
+      "relatedWorks": "《大同书》 / 《戊戌奏稿》",
+      "poeticCaption": "戊戌变法的思想从这81平方米的老屋里萌发。康有为用文字试图改变一个帝国，始于此地的蒙学。",
+      "route": [
+        "佛山市南海区丹灶镇银河社区苏村号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "戊戌变法的思想从这81平方米的老屋里萌发。康有为用文字试图改变一个帝国，始于此地的蒙学。",
+      "relatedPeople": [
+        "康有为"
+      ],
+      "sourceUrls": [
+        "https://www.iwenbo.fun/heritage/723.html",
+        "https://baike.baidu.com/item/%E5%BA%B7%E6%9C%89%E4%B8%BA%E6%95%85%E5%B1%85/2059840"
+      ],
+      "coordinates": {
+        "lat": 22.968,
+        "lng": 113.0232
+      },
+      "address": "佛山市南海区丹灶镇银河社区苏村"
+    },
+    {
+      "id": "fs-007",
+      "category": "散步",
+      "city": "佛山",
+      "title": "松塘村（南海区西樵镇）",
+      "location": "松塘村（南海区西樵镇）",
+      "currentLocationLabel": "南海区西樵镇松塘村",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史古村"
+      ],
+      "aiReason": "国家级历史文化名村，广东十大最美古村落，以书香文脉与岭南建筑美学著称，是佛山人文底蕴的极致样本。",
+      "relatedWorks": "",
+      "poeticCaption": "宋代开村，书香八百年。孔圣庙与养正书舍并肩而立，是一个村庄用建筑写成的文化宣言。",
+      "route": [
+        "佛山市南海区西樵镇松塘村号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "宋代开村，书香八百年。孔圣庙与养正书舍并肩而立，是一个村庄用建筑写成的文化宣言。",
+      "sourceUrls": [
+        "https://www.iwenbo.fun/village/340.html",
+        "https://gs.ctrip.com/html5/you/sight/foshan207/1513348.html"
+      ],
+      "coordinates": {
+        "lat": 22.863,
+        "lng": 112.989
+      },
+      "address": "佛山市南海区西樵镇松塘村"
+    },
+    {
+      "id": "fs-008",
+      "category": "文学",
+      "city": "佛山",
+      "title": "顺德清晖园",
+      "location": "顺德清晖园",
+      "currentLocationLabel": "顺德区大良清晖路23号",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史园林"
+      ],
+      "aiReason": "广东四大名园之一，是顺德士绅文化的物质结晶，也是研究岭南文人生活方式与审美观念的珍贵标本。",
+      "relatedWorks": "",
+      "poeticCaption": "中国十大名园之一。庭院深深，亭台水榭，顺德文人的生活美学在此凝固成一首无字长诗。",
+      "route": [
+        "佛山市顺德区大良清晖路23号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "中国十大名园之一。庭院深深，亭台水榭，顺德文人的生活美学在此凝固成一首无字长诗。",
+      "sourceUrls": [
+        "https://www.sdqinghuiyuan.cn/",
+        "http://fs.bendibao.com/tour/2022920/115073.shtm"
+      ],
+      "coordinates": {
+        "lat": 22.862,
+        "lng": 113.258
+      },
+      "address": "佛山市顺德区大良清晖路23号"
+    },
+    {
+      "id": "fs-009",
+      "category": "电影",
+      "city": "佛山",
+      "title": "逢简水乡",
+      "location": "逢简水乡",
+      "currentLocationLabel": "顺德区杏坛镇逢简村",
+      "distance": "—",
+      "duration": "约120-150分钟",
+      "tags": [
+        "电影拍摄地",
+        "历史古村"
+      ],
+      "aiReason": "佛山官方认定十大影视取景地之一，以水乡格局与岭南建筑著称，是大湾区最具画面感的古村场景。",
+      "relatedWorks": "",
+      "poeticCaption": "四面环水，石板古道，百余间岭南老屋。逢简是大湾区保存最完好的水乡诗意，也是影视剧反复借用的…",
+      "route": [
+        "佛山市顺德区杏坛镇逢简村号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "四面环水，石板古道，百余间岭南老屋。逢简是大湾区保存最完好的水乡诗意，也是影视剧反复借用的视觉母题。",
+      "sourceUrls": [
+        "https://gs.ctrip.com/html5/you/sight/foshan207/122474.html",
+        "https://m.thepaper.cn/baijiahao_10556651"
+      ],
+      "coordinates": {
+        "lat": 22.896,
+        "lng": 113.1025
+      },
+      "address": "佛山市顺德区杏坛镇逢简村"
+    },
+    {
+      "id": "fs-010",
+      "category": "戏剧",
+      "city": "佛山",
+      "title": "广东粤剧博物馆（石湾）",
+      "location": "广东粤剧博物馆（石湾）",
+      "currentLocationLabel": "禅城区石湾镇街道辖区",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "戏剧/剧场相关地点",
+        "戏剧博物馆"
+      ],
+      "aiReason": "佛山是粤剧的重要发源地之一，粤剧博物馆是研究岭南戏剧文化的核心机构，与广州粤剧艺术博物馆形成双轴。",
+      "relatedWorks": "",
+      "poeticCaption": "红毹翻飞，丝竹悠扬。这里记录的不只是粤剧的历史，更是岭南人借戏说情的生命哲学。",
+      "route": [
+        "佛山市禅城区石湾镇街道辖区号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "红毹翻飞，丝竹悠扬。这里记录的不只是粤剧的历史，更是岭南人借戏说情的生命哲学。",
+      "sourceUrls": [
+        "https://gs.ctrip.com/html5/you/sight/foshan207/122516.html"
+      ],
+      "coordinates": {
+        "lat": 23.0378,
+        "lng": 113.102
+      },
+      "address": "佛山市禅城区石湾镇街道辖区"
+    },
+    {
+      "id": "fs-011",
+      "category": "散步",
+      "city": "佛山",
+      "title": "烟桥村古建筑群",
+      "location": "烟桥村古建筑群",
+      "currentLocationLabel": "南海区九江镇烟桥村",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史古村"
+      ],
+      "aiReason": "佛山官方认定影视取景地，保存完好的清代岭南村落，是岭南乡土文学叙事最具代表性的活态场景。",
+      "relatedWorks": "",
+      "poeticCaption": "炊烟与古桥共名，村名已是一首诗。清代岭南乡村书院与宗祠在这里以最完整的姿态留存至今。",
+      "route": [
+        "佛山市南海区九江镇烟桥村号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "炊烟与古桥共名，村名已是一首诗。清代岭南乡村书院与宗祠在这里以最完整的姿态留存至今。",
+      "sourceUrls": [
+        "https://m.thepaper.cn/baijiahao_10556651"
+      ],
+      "coordinates": {
+        "lat": 22.9462,
+        "lng": 113.0803
+      },
+      "address": "佛山市南海区九江镇烟桥村"
+    },
+    {
+      "id": "fs-012",
+      "category": "文学",
+      "city": "佛山",
+      "title": "碧江金楼",
+      "location": "碧江金楼",
+      "currentLocationLabel": "顺德区北滘镇碧江居委会碧江金楼文化旅游区",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史建筑"
+      ],
+      "aiReason": "碧江金楼是岭南私家大宅的杰出代表，以金丝楠木建造，建筑本身即是岭南民间叙事艺术的最高成就之一。",
+      "relatedWorks": "",
+      "poeticCaption": "岭南明清建筑群中的金丝楠木瑰宝。门楣上的木雕，是古代工匠以刀代笔写下的岭南诗行。",
+      "route": [
+        "佛山市顺德区北滘镇碧江居委会碧江金楼文化旅游区号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "岭南明清建筑群中的金丝楠木瑰宝。门楣上的木雕，是古代工匠以刀代笔写下的岭南诗行。",
+      "sourceUrls": [
+        "https://m.thepaper.cn/baijiahao_10556651"
+      ],
+      "coordinates": {
+        "lat": 22.888,
+        "lng": 113.1988
+      },
+      "address": "佛山市顺德区北滘镇碧江居委会碧江金楼文化旅游区"
+    },
+    {
+      "id": "fs-013",
+      "category": "电影",
+      "city": "佛山",
+      "title": "南社明清古村落",
+      "location": "南社明清古村落",
+      "currentLocationLabel": "茶山镇南社村（注：南社村行政属东莞，与佛山南社需",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "电影拍摄地",
+        "历史古村"
+      ],
+      "aiReason": "全国重点文物保护单位，是珠三角保存最完整的明清时期村落之一，建筑密度与人文内涵俱属珠三角之最。",
+      "relatedWorks": "",
+      "poeticCaption": "五百年宗祠群落，古榕垂须，砖雕如绣。每一条石板路的尽头，都藏着一个岭南家族的叙事与骄傲。",
+      "route": [
+        "东莞市茶山镇南社村（注：南社村行政属东莞，与佛山南社需区分）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "五百年宗祠群落，古榕垂须，砖雕如绣。每一条石板路的尽头，都藏着一个岭南家族的叙事与骄傲。",
+      "sourceUrls": [
+        "https://idg.timedg.com/p/21172046.shtml"
+      ],
+      "coordinates": {
+        "lat": 22.781,
+        "lng": 113.739
+      },
+      "address": "东莞市茶山镇南社村（注：南社村行政属东莞，与佛山南社需区分）"
+    },
+    {
+      "id": "fs-014",
+      "category": "书店",
+      "city": "佛山",
+      "title": "佛山先行书店",
+      "location": "佛山先行书店",
+      "currentLocationLabel": "禅城区垂虹路",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "独立书店/书屋",
+        "独立书店"
+      ],
+      "aiReason": "佛山本土知名独立书店，电影取景地，以人文选书与在地文化活动著称，是佛山文学生活的重要锚点。",
+      "relatedWorks": "",
+      "poeticCaption": "电影《老师·好》曾在此取景。这家书店证明了：在佛山，文学与武术一样，都是从街巷里长出来的。",
+      "route": [
+        "佛山市禅城区垂虹路号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "电影《老师·好》曾在此取景。这家书店证明了：在佛山，文学与武术一样，都是从街巷里长出来的。",
+      "sourceUrls": [
+        "https://m.thepaper.cn/baijiahao_10556651"
+      ],
+      "coordinates": {
+        "lat": 23.0195,
+        "lng": 113.1258
+      },
+      "address": "佛山市禅城区垂虹路"
+    },
+    {
+      "id": "cz-006",
+      "category": "文学",
+      "city": "潮州",
+      "title": "许驸马府",
+      "location": "许驸马府",
+      "currentLocationLabel": "潮州市区中山路葡萄巷东府埕4号",
+      "distance": "—",
+      "duration": "约45-60分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史建筑"
+      ],
+      "aiReason": "全国重点文物保护单位，宋代府第建筑孤例，是潮州古城历史叙事最具宋代气息的实物地标。",
+      "relatedWorks": "",
+      "poeticCaption": "北宋宰相之女的驸马府，民间唯一留存的宋代驸马府第。九百年的院落气息，藏在葡萄巷深处。",
+      "route": [
+        "广东省潮州市区中山路葡萄巷东府埕4号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "北宋宰相之女的驸马府，民间唯一留存的宋代驸马府第。九百年的院落气息，藏在葡萄巷深处。",
+      "relatedPeople": [
+        "许珏"
+      ],
+      "sourceUrls": [
+        "https://zh.wikipedia.org/zh-hans/%E8%AE%B8%E9%A9%B8%E9%A9%AC%E5%BA%9C",
+        "https://www.chaozhou.gov.cn/czzjj/gkmlpt/content/3/3771/post_3771698.html"
+      ],
+      "coordinates": {
+        "lat": 23.6736,
+        "lng": 116.6428
+      },
+      "address": "广东省潮州市区中山路葡萄巷东府埕4号"
+    },
+    {
+      "id": "cz-007",
+      "category": "文学",
+      "city": "潮州",
+      "title": "己略黄公祠",
+      "location": "己略黄公祠",
+      "currentLocationLabel": "潮州市湘桥区义安路铁巷2号",
+      "distance": "—",
+      "duration": "约30-45分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史建筑"
+      ],
+      "aiReason": "全国重点文物保护单位，潮州木雕艺术的最高峰，是潮汕民间叙事艺术体系中技术性与文学性最完美的结合体。",
+      "relatedWorks": "",
+      "poeticCaption": "潮州木雕第一绝。方寸之间，刀法如诗，百余年前工匠们在这里完成了岭南最繁复的视觉叙事。",
+      "route": [
+        "广东省潮州市湘桥区义安路铁巷2号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "潮州木雕第一绝。方寸之间，刀法如诗，百余年前工匠们在这里完成了岭南最繁复的视觉叙事。",
+      "sourceUrls": [
+        "https://zh.wikipedia.org/zh-hans/%E5%B7%B1%E7%95%A5%E9%BB%84%E5%85%AC%E7%A5%A0",
+        "https://baike.baidu.com/item/%E5%B7%B1%E7%95%A5%E9%BB%84%E5%85%AC%E7%A5%A0/6895716"
+      ],
+      "coordinates": {
+        "lat": 23.674,
+        "lng": 116.637
+      },
+      "address": "广东省潮州市湘桥区义安路铁巷2号"
+    },
+    {
+      "id": "cz-008",
+      "category": "散步",
+      "city": "潮州",
+      "title": "龙湖古寨",
+      "location": "龙湖古寨",
+      "currentLocationLabel": "潮州市潮安区龙湖镇护堤路",
+      "distance": "—",
+      "duration": "约120-180分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史古村"
+      ],
+      "aiReason": "潮汕历史最悠久、规模最大的古寨之一，保存完整的传统聚落格局，是理解潮汕家族文化叙事的最佳场域。",
+      "relatedWorks": "",
+      "poeticCaption": "始于宋，繁于清，素有\"潮居典范\"之誉。走过七街六巷，仿佛穿越了整部潮汕的家族小说。",
+      "route": [
+        "广东省潮州市潮安区龙湖镇护堤路号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "始于宋，繁于清，素有\"潮居典范\"之誉。走过七街六巷，仿佛穿越了整部潮汕的家族小说。",
+      "sourceUrls": [
+        "https://www.chaoan.gov.cn/zjca/calv/cajqjd/content/post_3455147.html",
+        "https://gs.ctrip.com/html5/you/sight/chaozhou467/56809.html"
+      ],
+      "coordinates": {
+        "lat": 23.573,
+        "lng": 116.633
+      },
+      "address": "广东省潮州市潮安区龙湖镇护堤路"
+    },
+    {
+      "id": "cz-009",
+      "category": "文学",
+      "city": "潮州",
+      "title": "潮州广济楼",
+      "location": "潮州广济楼",
+      "currentLocationLabel": "潮州市湘桥区环城西路",
+      "distance": "—",
+      "duration": "约30-45分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史建筑"
+      ],
+      "aiReason": "明代城楼，潮州古城西门标志，与广济桥、牌坊街共同构成潮州文化景观的三角核心，是游览古城的视觉制高点。",
+      "relatedWorks": "",
+      "poeticCaption": "古城的守门人，屹立六百年。登楼望去，牌坊街与广济桥在视野里构成潮州最完美的历史叙事轴线。",
+      "route": [
+        "广东省潮州市湘桥区环城西路号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "古城的守门人，屹立六百年。登楼望去，牌坊街与广济桥在视野里构成潮州最完美的历史叙事轴线。",
+      "sourceUrls": [
+        "https://www.chaozhou.gov.cn/ywdt/czyw/content/post_3880940.html"
+      ],
+      "coordinates": {
+        "lat": 23.662,
+        "lng": 116.6238
+      },
+      "address": "广东省潮州市湘桥区环城西路"
+    },
+    {
+      "id": "cz-010",
+      "category": "文学",
+      "city": "潮州",
+      "title": "潮州饶宗颐学术馆",
+      "location": "潮州饶宗颐学术馆",
+      "currentLocationLabel": "潮州市湘桥区文祠路",
+      "distance": "—",
+      "duration": "约45-60分钟",
+      "tags": [
+        "文学相关景区",
+        "文学机构"
+      ],
+      "aiReason": "饶宗颐是20世纪最伟大的汉学家之一，潮州人，其学术馆是潮州向国际学界贡献最高智识的文化地标。",
+      "relatedWorks": "《选堂诗词集》 / 《饶宗颐二十世纪学术文集》",
+      "poeticCaption": "国学大师饶宗颐的精神故乡。敦煌学、甲骨文、诗词、书画——他以一人之力，构建了一座文明的图书馆。",
+      "route": [
+        "广东省潮州市湘桥区文祠路号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "国学大师饶宗颐的精神故乡。敦煌学、甲骨文、诗词、书画——他以一人之力，构建了一座文明的图书馆。",
+      "relatedPeople": [
+        "饶宗颐"
+      ],
+      "sourceUrls": [
+        "https://www.chaozhou.gov.cn/zjcz/csmp/content/post_3369550.html"
+      ],
+      "coordinates": {
+        "lat": 23.6583,
+        "lng": 116.6285
+      },
+      "address": "广东省潮州市湘桥区文祠路"
+    },
+    {
+      "id": "cz-011",
+      "category": "散步",
+      "city": "潮州",
+      "title": "潮州意溪镇·陶瓷散步路线",
+      "location": "潮州意溪镇·陶瓷散步路线",
+      "currentLocationLabel": "潮州市湘桥区意溪镇",
+      "distance": "—",
+      "duration": "约120-180分钟",
+      "tags": [
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "潮州是中国重要的陶瓷产地，意溪镇保留了传统制瓷工艺与古镇格局，是潮州非遗文化叙事的重要空间。",
+      "relatedWorks": "",
+      "poeticCaption": "青花瓷窑与韩江并行。意溪古镇的窑火与书香交织，是一条以陶瓷美学为语言的岭南文化散步路。",
+      "route": [
+        "广东省潮州市湘桥区意溪镇号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "青花瓷窑与韩江并行。意溪古镇的窑火与书香交织，是一条以陶瓷美学为语言的岭南文化散步路。",
+      "sourceUrls": [
+        "https://whly.gd.gov.cn/news_newdsxw/content/post_3918926.html"
+      ],
+      "coordinates": {
+        "lat": 23.688,
+        "lng": 116.658
+      },
+      "address": "广东省潮州市湘桥区意溪镇"
+    },
+    {
+      "id": "cz-012",
+      "category": "散步",
+      "city": "潮州",
+      "title": "潮州古城徒步：从广济楼至韩文公祠",
+      "location": "潮州古城徒步：从广济楼至韩文公祠",
+      "currentLocationLabel": "潮州市湘桥区（广济楼→牌坊街→广济桥→韩文公祠，",
+      "distance": "—",
+      "duration": "约180-240分钟",
+      "tags": [
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "将潮州最核心的文化遗址串联成完整的步行回路，既是人文旅游精华路线，也是感受韩愈文化影响力的最佳方式。",
+      "relatedWorks": "《师说》 / 《左迁至蓝关示侄孙湘》",
+      "poeticCaption": "从西门出发，穿越整座古城，渡桥登山至韩祠——这是一条文字书写的朝圣之路。",
+      "route": [
+        "广东省潮州市湘桥区（广济楼→牌坊街→广济桥→韩文公祠，全程约4公里）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "从西门出发，穿越整座古城，渡桥登山至韩祠——这是一条文字书写的朝圣之路。",
+      "relatedPeople": [
+        "韩愈",
+        "韩湘子"
+      ],
+      "sourceUrls": [
+        "https://www.mct.gov.cn/whzx/whyw/202010/t20201014_876391.htm"
+      ],
+      "coordinates": {
+        "lat": 23.662,
+        "lng": 116.636
+      },
+      "address": "广东省潮州市湘桥区（广济楼→牌坊街→广济桥→韩文公祠，全程约4公里）"
+    },
+    {
+      "id": "cz-013",
+      "category": "文学",
+      "city": "潮州",
+      "title": "潮州西湖公园",
+      "location": "潮州西湖公园",
+      "currentLocationLabel": "潮州市湘桥区西湖路",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关景区",
+        "历史园林"
+      ],
+      "aiReason": "潮州西湖历史悠久，是历代潮州文人创作的重要场所，留有大量诗词题咏，是潮州文学地理的重要节点。",
+      "relatedWorks": "",
+      "poeticCaption": "千年湖畔，文人雅集之地。西湖与湖心亭在历代潮州诗人的笔下被反复书写，是潮州最诗意的公共空间。",
+      "route": [
+        "广东省潮州市湘桥区西湖路号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "千年湖畔，文人雅集之地。西湖与湖心亭在历代潮州诗人的笔下被反复书写，是潮州最诗意的公共空间。",
+      "sourceUrls": [
+        "https://you.ctrip.com/travels/467/3956860.html"
+      ],
+      "coordinates": {
+        "lat": 23.6577,
+        "lng": 116.6213
+      },
+      "address": "广东省潮州市湘桥区西湖路"
+    },
+    {
+      "id": "cz-014",
+      "category": "文学",
+      "city": "潮州",
+      "title": "潮州古城灯谜文化体验",
+      "location": "潮州古城灯谜文化体验",
+      "currentLocationLabel": "潮州市湘桥区太平路（灯谜活动常于牌坊街一带举行）",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关景区",
+        "文化体验"
+      ],
+      "aiReason": "潮州灯谜是国家级非物质文化遗产，以文学性与趣味性著称，是潮州民间文学活动的最高表达形式。",
+      "relatedWorks": "",
+      "poeticCaption": "潮州灯谜甲天下。每逢元宵，满城谜语飞扬，是这座古城用文字游戏书写的最平民化诗歌狂欢。",
+      "route": [
+        "广东省潮州市湘桥区太平路（灯谜活动常于牌坊街一带举行）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "潮州灯谜甲天下。每逢元宵，满城谜语飞扬，是这座古城用文字游戏书写的最平民化诗歌狂欢。",
+      "sourceUrls": [
+        "https://www.chaozhou.gov.cn/ywdt/czyw/content/post_3880940.html"
+      ],
+      "coordinates": {
+        "lat": 23.6603,
+        "lng": 116.63
+      },
+      "address": "广东省潮州市湘桥区太平路（灯谜活动常于牌坊街一带举行）"
+    },
+    {
+      "id": "cz-015",
+      "category": "文学",
+      "city": "潮州",
+      "title": "潮州手拉朱泥壶展示馆",
+      "location": "潮州手拉朱泥壶展示馆",
+      "currentLocationLabel": "潮州市枫溪区（枫溪是潮州陶瓷核心产区）",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关景区",
+        "非遗空间"
+      ],
+      "aiReason": "手拉朱泥壶是国家级非遗，潮州茶文化的核心器物，与潮州工夫茶共同构成潮汕文人生活美学的最高叙事。",
+      "relatedWorks": "",
+      "poeticCaption": "一捧红泥，百道工序，千年茶道。朱泥壶是潮州最文人化的物件，也是这座城市献给慢时光的最精妙诗章。",
+      "route": [
+        "广东省潮州市枫溪区（枫溪是潮州陶瓷核心产区）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "一捧红泥，百道工序，千年茶道。朱泥壶是潮州最文人化的物件，也是这座城市献给慢时光的最精妙诗章。",
+      "sourceUrls": [
+        "https://www.chaozhou.gov.cn/zjcz/csmp/content/post_3369550.html"
+      ],
+      "coordinates": {
+        "lat": 23.661,
+        "lng": 116.641
+      },
+      "address": "广东省潮州市枫溪区（枫溪是潮州陶瓷核心产区）"
+    },
+    {
+      "id": "zh-004",
+      "category": "电影",
+      "city": "珠海",
+      "title": "圆明新园",
+      "location": "圆明新园",
+      "currentLocationLabel": "珠海市香洲区兰埔路与白石路交叉路口西侧",
+      "distance": "—",
+      "duration": "约120-180分钟",
+      "tags": [
+        "电影拍摄地",
+        "主题园区"
+      ],
+      "aiReason": "华南最大清代皇家园林复原景区，大量历史古装剧在此取景，具有极强的历史叙事视觉冲击力。",
+      "relatedWorks": "",
+      "poeticCaption": "南方的紫禁城。大水法、远瀛观在珠海的阳光下重生，是一部用建筑写成的历史修复报告。",
+      "route": [
+        "广东省珠海市香洲区兰埔路与白石路交叉路口西侧号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "南方的紫禁城。大水法、远瀛观在珠海的阳光下重生，是一部用建筑写成的历史修复报告。",
+      "sourceUrls": [
+        "https://baike.baidu.com/item/%E5%9C%86%E6%98%8E%E6%96%B0%E5%9B%AD/1067950",
+        "https://m.zh.bendibao.com/jingdian/yuanmingxinyuan/"
+      ],
+      "coordinates": {
+        "lat": 22.255,
+        "lng": 113.524
+      },
+      "address": "广东省珠海市香洲区兰埔路与白石路交叉路口西侧"
+    },
+    {
+      "id": "zh-005",
+      "category": "散步",
+      "city": "珠海",
+      "title": "斗门古街（旧街）",
+      "location": "斗门古街（旧街）",
+      "currentLocationLabel": "珠海市斗门区斗门镇斗门大马路旧街",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史街区"
+      ],
+      "aiReason": "斗门古街建于清末，是珠海保存最完整的近代商业街区，见证了珠江口贸易繁荣史，具有重要的叙事文献价值。",
+      "relatedWorks": "",
+      "poeticCaption": "清末民初的葡式与欧陆风情建筑，整街完好如初。海风与旧砖的气息，是珠海最老的一段独白。",
+      "route": [
+        "广东省珠海市斗门区斗门镇斗门大马路旧街号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "清末民初的葡式与欧陆风情建筑，整街完好如初。海风与旧砖的气息，是珠海最老的一段独白。",
+      "sourceUrls": [
+        "https://touch.travel.qunar.com/poi/10020015",
+        "https://gs.ctrip.com/html5/you/sight/zhuhai27/1483126.html"
+      ],
+      "coordinates": {
+        "lat": 22.2358,
+        "lng": 113.21
+      },
+      "address": "广东省珠海市斗门区斗门镇斗门大马路旧街"
+    },
+    {
+      "id": "zh-006",
+      "category": "文学",
+      "city": "珠海",
+      "title": "外伶仃岛",
+      "location": "外伶仃岛",
+      "currentLocationLabel": "珠海市香洲区担杆镇外伶仃岛",
+      "distance": "—",
+      "duration": "约全天",
+      "tags": [
+        "文学相关景区",
+        "自然景区"
+      ],
+      "aiReason": "外伶仃岛与文天祥《过零丁洋》的历史叙事深度绑定，是珠三角最具文学感的海岛地标，也是爱国文学的实地课堂。",
+      "relatedWorks": "《过零丁洋》",
+      "poeticCaption": "\"零丁洋里叹零丁\"的历史现场。文天祥写下绝命诗的那片海，今日仍然在讲述忠烈与孤独的古老故事。",
+      "route": [
+        "广东省珠海市香洲区担杆镇外伶仃岛号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "\"零丁洋里叹零丁\"的历史现场。文天祥写下绝命诗的那片海，今日仍然在讲述忠烈与孤独的古老故事。",
+      "relatedPeople": [
+        "文天祥"
+      ],
+      "sourceUrls": [
+        "https://zh.wikipedia.org/zh-hans/%E5%A4%96%E4%BC%B6%E4%BB%83%E5%B3%B6",
+        "https://baike.baidu.com/item/%E5%A4%96%E4%BC%B6%E4%BB%83%E5%B2%9B/2429651"
+      ],
+      "coordinates": {
+        "lat": 22.0996,
+        "lng": 114.0299
+      },
+      "address": "广东省珠海市香洲区担杆镇外伶仃岛"
+    },
+    {
+      "id": "zh-007",
+      "category": "文学",
+      "city": "珠海",
+      "title": "珠海博物馆·珠海规划展览馆",
+      "location": "珠海博物馆·珠海规划展览馆",
+      "currentLocationLabel": "珠海市香洲区九洲大道中3508号",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关景区",
+        "公共博物馆"
+      ],
+      "aiReason": "珠海市级综合博物馆，收藏了珠海从史前到当代的文化遗存，是了解珠海城市文化叙事脉络的最佳起点。",
+      "relatedWorks": "",
+      "poeticCaption": "城市的自我叙事。珠海以博物馆的形式重新讲述自己从渔村到特区的人生故事，每件藏品都是一个注脚。",
+      "route": [
+        "广东省珠海市香洲区九洲大道中3508号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "城市的自我叙事。珠海以博物馆的形式重新讲述自己从渔村到特区的人生故事，每件藏品都是一个注脚。",
+      "sourceUrls": [
+        "https://m.zh.bendibao.com/tour/lvyouditu/"
+      ],
+      "coordinates": {
+        "lat": 22.2712,
+        "lng": 113.5766
+      },
+      "address": "广东省珠海市香洲区九洲大道中3508号"
+    },
+    {
+      "id": "zh-008",
+      "category": "文学",
+      "city": "珠海",
+      "title": "珠海渔女雕像",
+      "location": "珠海渔女雕像",
+      "currentLocationLabel": "珠海市香洲区香炉湾沙滩",
+      "distance": "—",
+      "duration": "约30分钟",
+      "tags": [
+        "文学相关景区",
+        "城市地标"
+      ],
+      "aiReason": "珠海城市标志，传说与现实交织，雕像背后的渔女传说是珠海地方文学叙事中最重要的民间母题。",
+      "relatedWorks": "《珠还记》",
+      "poeticCaption": "城市的第一张名片，神话的现代凝固。渔女高举明珠的姿态，是珠海最简洁也最文学的城市自我想象。",
+      "route": [
+        "广东省珠海市香洲区香炉湾沙滩号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "城市的第一张名片，神话的现代凝固。渔女高举明珠的姿态，是珠海最简洁也最文学的城市自我想象。",
+      "sourceUrls": [
+        "https://m.zh.bendibao.com/tour/jingdianbao/map.php"
+      ],
+      "coordinates": {
+        "lat": 22.2559,
+        "lng": 113.5755
+      },
+      "address": "广东省珠海市香洲区香炉湾沙滩"
+    },
+    {
+      "id": "zh-009",
+      "category": "散步",
+      "city": "珠海",
+      "title": "珠海横琴岛生态散步路线",
+      "location": "珠海横琴岛生态散步路线",
+      "currentLocationLabel": "珠海市横琴新区（环岛路沿线）",
+      "distance": "—",
+      "duration": "约120-180分钟",
+      "tags": [
+        "文学散步路线",
+        "散步路线"
+      ],
+      "aiReason": "横琴是粤港澳大湾区最独特的地缘空间，三地文化在此交汇，生态湿地与城市开发并置，具有丰富的当代叙事张力。",
+      "relatedWorks": "",
+      "poeticCaption": "澳门在对岸，湿地在脚下。横琴的地理位置本身就是一种叙事——两种制度之间，是一条候鸟飞过的湿地。",
+      "route": [
+        "广东省珠海市横琴新区（环岛路沿线）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "澳门在对岸，湿地在脚下。横琴的地理位置本身就是一种叙事——两种制度之间，是一条候鸟飞过的湿地。",
+      "sourceUrls": [
+        "https://m.zh.bendibao.com/tour/lvyouditu/"
+      ],
+      "coordinates": {
+        "lat": 22.1228,
+        "lng": 113.5386
+      },
+      "address": "广东省珠海市横琴新区（环岛路沿线）"
+    },
+    {
+      "id": "zh-010",
+      "category": "文学",
+      "city": "珠海",
+      "title": "珠海航展中心·国际会展中心",
+      "location": "珠海航展中心·国际会展中心",
+      "currentLocationLabel": "珠海市金湾区三灶镇",
+      "distance": "—",
+      "duration": "约按展览",
+      "tags": [
+        "文学相关景区",
+        "城市地标"
+      ],
+      "aiReason": "珠海航展是亚洲规模最大的航空展，是珠海城市品牌的核心IP，也是当代中国科技叙事最具震撼力的视觉场域。",
+      "relatedWorks": "",
+      "poeticCaption": "两年一度的飞行诗章。当歼-20划过珠海上空，这片海湾成为中国最壮阔的技术叙事现场。",
+      "route": [
+        "广东省珠海市金湾区三灶镇号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "两年一度的飞行诗章。当歼-20划过珠海上空，这片海湾成为中国最壮阔的技术叙事现场。",
+      "sourceUrls": [
+        "https://m.zh.bendibao.com/tour/jingdianbao/map.php"
+      ],
+      "coordinates": {
+        "lat": 22.216,
+        "lng": 113.439
+      },
+      "address": "广东省珠海市金湾区三灶镇"
+    },
+    {
+      "id": "zh-012",
+      "category": "戏剧",
+      "city": "珠海",
+      "title": "珠海格力大剧院",
+      "location": "珠海格力大剧院",
+      "currentLocationLabel": "珠海市香洲区金鼎镇金鼎大道",
+      "distance": "—",
+      "duration": "约按演出",
+      "tags": [
+        "戏剧/剧场相关地点",
+        "现代剧院"
+      ],
+      "aiReason": "珠海最重要的综合演艺场所，是珠海城市文化形象工程的核心建筑，也是粤西地区高雅演艺的重要输出地。",
+      "relatedWorks": "",
+      "poeticCaption": "珠海湾畔的艺术方舟。这座造型奇异的建筑以水为镜，承载了珠海对高雅艺术生活的全部野心。",
+      "route": [
+        "广东省珠海市香洲区金鼎镇金鼎大道号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "珠海湾畔的艺术方舟。这座造型奇异的建筑以水为镜，承载了珠海对高雅艺术生活的全部野心。",
+      "sourceUrls": [
+        "https://m.zh.bendibao.com/tour/jingdianbao/map.php"
+      ],
+      "coordinates": {
+        "lat": 22.215,
+        "lng": 113.528
+      },
+      "address": "广东省珠海市香洲区金鼎镇金鼎大道"
+    },
+    {
+      "id": "zh-013",
+      "category": "文学",
+      "city": "珠海",
+      "title": "珠海唐家共乐园",
+      "location": "珠海唐家共乐园",
+      "currentLocationLabel": "珠海市香洲区唐家湾镇唐家村",
+      "distance": "—",
+      "duration": "约45-60分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史园林"
+      ],
+      "aiReason": "唐家共乐园是珠海唐家湾历史文化名镇的重要组成部分，是近代岭南买办阶层私家园林文化的代表性遗址。",
+      "relatedWorks": "",
+      "poeticCaption": "清末买办唐廷庚所建的私家园林，岭南近代园林的珍贵遗存。花木扶疏间，是一段隐逸的世界主义者记忆。",
+      "route": [
+        "广东省珠海市香洲区唐家湾镇唐家村号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "清末买办唐廷庚所建的私家园林，岭南近代园林的珍贵遗存。花木扶疏间，是一段隐逸的世界主义者记忆。",
+      "relatedPeople": [
+        "唐廷庚"
+      ],
+      "sourceUrls": [
+        "https://zh.bendibao.com/tour/202447/94269.shtm"
+      ],
+      "coordinates": {
+        "lat": 22.397,
+        "lng": 113.605
+      },
+      "address": "广东省珠海市香洲区唐家湾镇唐家村"
+    },
+    {
+      "id": "zh-014",
+      "category": "文学",
+      "city": "珠海",
+      "title": "梅溪牌坊",
+      "location": "梅溪牌坊",
+      "currentLocationLabel": "珠海市香洲区唐家湾镇唐家村梅溪",
+      "distance": "—",
+      "duration": "约20-30分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史建筑"
+      ],
+      "aiReason": "全国重点文物保护单位，中西建筑美学交融的稀有孤例，是近代华商文化叙事中最具视觉张力的历史建筑之一。",
+      "relatedWorks": "",
+      "poeticCaption": "为旅沪洋行买办唐廷枢所建，西洋巴洛克与中式牌坊的奇异融合，是珠海最直观的东西文化叙事冲突现场。",
+      "route": [
+        "广东省珠海市香洲区唐家湾镇唐家村梅溪号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "为旅沪洋行买办唐廷枢所建，西洋巴洛克与中式牌坊的奇异融合，是珠海最直观的东西文化叙事冲突现场。",
+      "relatedPeople": [
+        "唐廷枢"
+      ],
+      "sourceUrls": [
+        "https://welcome.bnuzh.edu.cn/lzbsd/3749b79c3cfa4fc5bdcf02993d992b3d.htm"
+      ],
+      "coordinates": {
+        "lat": 22.3975,
+        "lng": 113.6025
+      },
+      "address": "广东省珠海市香洲区唐家湾镇唐家村梅溪"
+    },
+    {
+      "id": "zh-015",
+      "category": "书店",
+      "city": "珠海",
+      "title": "珠海北理工大学（汇华书院）",
+      "location": "珠海北理工大学（汇华书院）",
+      "currentLocationLabel": "珠海市金湾区北京理工大学珠海学院",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "独立书店/书屋",
+        "文学聚落"
+      ],
+      "aiReason": "珠海高校人文书院的代表，以文学、哲学、艺术跨学科培养为特色，是珠海新生代文学力量的重要培育空间。",
+      "relatedWorks": "",
+      "poeticCaption": "大学书院里的文学生态。汇华书院以人文教育为核心，是珠海最具活力的青年文学策源地。",
+      "route": [
+        "广东省珠海市金湾区北京理工大学珠海学院号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "大学书院里的文学生态。汇华书院以人文教育为核心，是珠海最具活力的青年文学策源地。",
+      "sourceUrls": [
+        "https://m.zh.bendibao.com/tour/lvyouditu/"
+      ],
+      "coordinates": {
+        "lat": 22.163,
+        "lng": 113.549
+      },
+      "address": "广东省珠海市金湾区北京理工大学珠海学院"
+    },
+    {
+      "id": "dg-002",
+      "category": "文学",
+      "city": "东莞",
+      "title": "鸦片战争博物馆（虎门销烟池旧址）",
+      "location": "鸦片战争博物馆（虎门销烟池旧址）",
+      "currentLocationLabel": "东莞市虎门镇解放路口",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史遗址"
+      ],
+      "aiReason": "国家一级博物馆，中国近代史的开端之地，是全国最重要的爱国主义教育基地之一，文学与历史叙事双重价值极高。",
+      "relatedWorks": "《虎门销烟》",
+      "poeticCaption": "1839年，237万斤鸦片在这里化为灰烬。这个燃烧的历史时刻，点燃了中国近代史最初的文学想象。",
+      "route": [
+        "广东省东莞市虎门镇解放路口号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "1839年，237万斤鸦片在这里化为灰烬。这个燃烧的历史时刻，点燃了中国近代史最初的文学想象。",
+      "relatedPeople": [
+        "林则徐"
+      ],
+      "sourceUrls": [
+        "https://m.mp.oeeee.com/a/BAAFRD000020231113874076.html"
+      ],
+      "coordinates": {
+        "lat": 22.8238,
+        "lng": 113.5493
+      },
+      "address": "广东省东莞市虎门镇解放路口"
+    },
+    {
+      "id": "dg-003",
+      "category": "书店",
+      "city": "东莞",
+      "title": "莞城图书馆",
+      "location": "莞城图书馆",
+      "currentLocationLabel": "东莞市莞城街道高第街5号3-4层",
+      "distance": "—",
+      "duration": "约60-180分钟",
+      "tags": [
+        "文学相关景区",
+        "公共图书馆"
+      ],
+      "aiReason": "莞城图书馆以古籍收藏与文史研究为特色，是东莞城区最重要的知识文化聚集点，品牌阅读活动影响广泛。",
+      "relatedWorks": "",
+      "poeticCaption": "以艺术文史为特色的专业图书馆。莞城书香浸润之地，杨宝霖系列讲座是这里最动人的人文传承。",
+      "route": [
+        "广东省东莞市莞城街道高第街5号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "以艺术文史为特色的专业图书馆。莞城书香浸润之地，杨宝霖系列讲座是这里最动人的人文传承。",
+      "sourceUrls": [
+        "https://m.dg.bendibao.com/dglvyou/ly152574.shtm"
+      ],
+      "coordinates": {
+        "lat": 23.048,
+        "lng": 113.751
+      },
+      "address": "广东省东莞市莞城街道高第街5号3-4层"
+    },
+    {
+      "id": "dg-004",
+      "category": "散步",
+      "city": "东莞",
+      "title": "南社明清古村落",
+      "location": "南社明清古村落",
+      "currentLocationLabel": "东莞市茶山镇南社村",
+      "distance": "—",
+      "duration": "约120-180分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史古村"
+      ],
+      "aiReason": "全国重点文物保护单位，东莞文物八景之一，是珠三角保存最完整的明清村落，建筑密度与人文厚度在东莞首屈一指。",
+      "relatedWorks": "",
+      "poeticCaption": "明清祠堂群落，古榕蔽天。五百年宗族叙事凝固在每一块旧砖里，是珠三角最完整的乡土文学标本。",
+      "route": [
+        "广东省东莞市茶山镇南社村号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "明清祠堂群落，古榕蔽天。五百年宗族叙事凝固在每一块旧砖里，是珠三角最完整的乡土文学标本。",
+      "sourceUrls": [
+        "https://idg.timedg.com/p/21172046.shtml"
+      ],
+      "coordinates": {
+        "lat": 22.925,
+        "lng": 113.862
+      },
+      "address": "广东省东莞市茶山镇南社村"
+    },
+    {
+      "id": "dg-005",
+      "category": "书店",
+      "city": "东莞",
+      "title": "东莞图书馆（市总馆）",
+      "location": "东莞图书馆（市总馆）",
+      "currentLocationLabel": "东莞市南城街道鸿福路98号南侧中心广场",
+      "distance": "—",
+      "duration": "约60-180分钟",
+      "tags": [
+        "文学相关景区",
+        "公共图书馆"
+      ],
+      "aiReason": "国家一级图书馆，曾获美国图书馆协会国际创新奖，2020年一则工人留言引发全网共鸣，成为东莞人文精神的象征。",
+      "relatedWorks": "",
+      "poeticCaption": "\"我在东莞十七年...最后一天在图书馆看书。\"一名工人的留言，让这座图书馆成为时代最动人的注脚。",
+      "route": [
+        "广东省东莞市南城街道鸿福路98号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "\"我在东莞十七年...最后一天在图书馆看书。\"一名工人的留言，让这座图书馆成为时代最动人的注脚。",
+      "sourceUrls": [
+        "https://www.dglib.cn/",
+        "https://m.dg.bendibao.com/dglvyou/ly79528.shtm"
+      ],
+      "coordinates": {
+        "lat": 23.021,
+        "lng": 113.757
+      },
+      "address": "广东省东莞市南城街道鸿福路98号南侧中心广场"
+    },
+    {
+      "id": "dg-006",
+      "category": "文学",
+      "city": "东莞",
+      "title": "迎恩门城楼",
+      "location": "迎恩门城楼",
+      "currentLocationLabel": "东莞市莞城街道环城路",
+      "distance": "—",
+      "duration": "约30-45分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史建筑"
+      ],
+      "aiReason": "东莞文物八景之一，明代城防建筑，是东莞古城历史脉络最重要的物质载体，承载着莞城文学记忆的核心符号。",
+      "relatedWorks": "",
+      "poeticCaption": "东莞唯一留存的古城楼，立于旧城之上，是这座制造业大城在历史洪流中留下的最后一块文人印章。",
+      "route": [
+        "广东省东莞市莞城街道环城路号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "东莞唯一留存的古城楼，立于旧城之上，是这座制造业大城在历史洪流中留下的最后一块文人印章。",
+      "sourceUrls": [
+        "https://pub.timedg.com/s/2021-09/26/AP6150919de4b00010f8932b69.html"
+      ],
+      "coordinates": {
+        "lat": 23.0468,
+        "lng": 113.7518
+      },
+      "address": "广东省东莞市莞城街道环城路"
+    },
+    {
+      "id": "dg-007",
+      "category": "文学",
+      "city": "东莞",
+      "title": "樟木头\"中国作家第一村\"",
+      "location": "樟木头\"中国作家第一村\"",
+      "currentLocationLabel": "东莞市樟木头镇官仓古村",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学家故居",
+        "文学聚落"
+      ],
+      "aiReason": "东莞独有的文学景观，长期吸引全国知名作家驻创，是当代中国文学生态中最独特的集体创作空间。",
+      "relatedWorks": "",
+      "poeticCaption": "全国作家最密集的村庄。来自各地的文学者在这里共居创作，把一个南方古村变成了文学乌托邦的试验场。",
+      "route": [
+        "广东省东莞市樟木头镇官仓古村号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "全国作家最密集的村庄。来自各地的文学者在这里共居创作，把一个南方古村变成了文学乌托邦的试验场。",
+      "sourceUrls": [
+        "https://pub.timedg.com/a/2021-03/14/AP6126f7eee4b0b7fbb4ca147c.html"
+      ],
+      "coordinates": {
+        "lat": 22.917,
+        "lng": 114.07
+      },
+      "address": "广东省东莞市樟木头镇官仓古村"
+    },
+    {
+      "id": "dg-008",
+      "category": "戏剧",
+      "city": "东莞",
+      "title": "东莞大剧院",
+      "location": "东莞大剧院",
+      "currentLocationLabel": "东莞市南城街道鸿福路99号",
+      "distance": "—",
+      "duration": "约按演出",
+      "tags": [
+        "戏剧/剧场相关地点",
+        "现代剧院"
+      ],
+      "aiReason": "东莞的文化地标性建筑，是东莞城市文化形象从制造业向创意城市转型的核心象征，汇聚国内外顶级演出。",
+      "relatedWorks": "",
+      "poeticCaption": "珠三角最重要的综合性演艺场所之一。制造业之城以这座剧院宣示：东莞同样有权利与高雅艺术对话。",
+      "route": [
+        "广东省东莞市南城街道鸿福路99号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "珠三角最重要的综合性演艺场所之一。制造业之城以这座剧院宣示：东莞同样有权利与高雅艺术对话。",
+      "sourceUrls": [
+        "https://www.timedg.com/p/21167823.shtml"
+      ],
+      "coordinates": {
+        "lat": 23.0278,
+        "lng": 113.7518
+      },
+      "address": "广东省东莞市南城街道鸿福路99号"
+    },
+    {
+      "id": "dg-009",
+      "category": "散步",
+      "city": "东莞",
+      "title": "旨亭街历史文化街区",
+      "location": "旨亭街历史文化街区",
+      "currentLocationLabel": "东莞市莞城区旨亭街",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史街区"
+      ],
+      "aiReason": "东莞文化名人最密集的历史街区，容庚（古文字学）、冼玉清（岭南女诗人）等均与此地有深厚渊源。",
+      "relatedWorks": "",
+      "poeticCaption": "清代以来人才辈出的书香老街。容庚避难修学于此，容肇祖、伦明、冼玉清在这里构成东莞文化史的群…",
+      "route": [
+        "广东省东莞市莞城区旨亭街号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "清代以来人才辈出的书香老街。容庚避难修学于此，容肇祖、伦明、冼玉清在这里构成东莞文化史的群星时刻。",
+      "relatedPeople": [
+        "容庚",
+        "冼玉清",
+        "伦明"
+      ],
+      "sourceUrls": [
+        "https://pub.timedg.com/s/2021-09/26/AP6150919de4b00010f8932b69.html"
+      ],
+      "coordinates": {
+        "lat": 23.048,
+        "lng": 113.749
+      },
+      "address": "广东省东莞市莞城区旨亭街"
+    },
+    {
+      "id": "dg-010",
+      "category": "文学",
+      "city": "东莞",
+      "title": "金鳌洲塔",
+      "location": "金鳌洲塔",
+      "currentLocationLabel": "东莞市莞城街道金鳌洲（东江支流江心洲）",
+      "distance": "—",
+      "duration": "约30-45分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史建筑"
+      ],
+      "aiReason": "东莞文物八景之一，明代风水宝塔，是莞城文学视野中最具历史纵深感的地标，历代诗人多有题咏。",
+      "relatedWorks": "",
+      "poeticCaption": "万历年间建于江心洲，守望东江四百余年。古塔倒影入水，是莞城最古老的文学凝视之处。",
+      "route": [
+        "广东省东莞市莞城街道金鳌洲（东江支流江心洲）号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "万历年间建于江心洲，守望东江四百余年。古塔倒影入水，是莞城最古老的文学凝视之处。",
+      "sourceUrls": [
+        "https://pub.timedg.com/a/2024-10/20/AP6715084ee4b07d6c86a4ff17.html"
+      ],
+      "coordinates": {
+        "lat": 23.0433,
+        "lng": 113.7622
+      },
+      "address": "广东省东莞市莞城街道金鳌洲（东江支流江心洲）"
+    },
+    {
+      "id": "dg-011",
+      "category": "文学",
+      "city": "东莞",
+      "title": "大岭山抗日根据地旧址",
+      "location": "大岭山抗日根据地旧址",
+      "currentLocationLabel": "东莞市大岭山镇百花洞村",
+      "distance": "—",
+      "duration": "约90-120分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史遗址"
+      ],
+      "aiReason": "全国爱国主义教育基地，东莞文物八景之一，东江纵队华南抗战核心基地，具有重要的革命历史文学叙事价值。",
+      "relatedWorks": "",
+      "poeticCaption": "东江纵队的精神腹地。山林间的旧屋与战壕，记录着华南抗战最隐秘也最坚韧的那段叙事。",
+      "route": [
+        "广东省东莞市大岭山镇百花洞村号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "东江纵队的精神腹地。山林间的旧屋与战壕，记录着华南抗战最隐秘也最坚韧的那段叙事。",
+      "relatedPeople": [
+        "曾生"
+      ],
+      "sourceUrls": [
+        "https://webzdg.sun0769.com/web/news/content/502883?share=1"
+      ],
+      "coordinates": {
+        "lat": 22.837,
+        "lng": 113.735
+      },
+      "address": "广东省东莞市大岭山镇百花洞村"
+    },
+    {
+      "id": "dg-012",
+      "category": "文学",
+      "city": "东莞",
+      "title": "东莞市民广场·莞城美术馆",
+      "location": "东莞市民广场·莞城美术馆",
+      "currentLocationLabel": "东莞市莞城街道高第街1号市民广场北楼",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关景区",
+        "艺术场馆"
+      ],
+      "aiReason": "莞城美术馆是东莞城区核心文化展览机构，承接了岭南画人张穆等重要展览，是东莞艺术文化叙事的重要场所。",
+      "relatedWorks": "",
+      "poeticCaption": "岭南画人张穆的艺术首展在此举办。莞城美术馆是东莞当代艺术生态最活跃的展示平台。",
+      "route": [
+        "广东省东莞市莞城街道高第街1号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "岭南画人张穆的艺术首展在此举办。莞城美术馆是东莞当代艺术生态最活跃的展示平台。",
+      "relatedPeople": [
+        "张穆"
+      ],
+      "sourceUrls": [
+        "https://www.taoart.com/information/detail/15880.htm"
+      ],
+      "coordinates": {
+        "lat": 23.0478,
+        "lng": 113.7508
+      },
+      "address": "广东省东莞市莞城街道高第街1号市民广场北楼"
+    },
+    {
+      "id": "dg-013",
+      "category": "文学",
+      "city": "东莞",
+      "title": "东莞虎门威远炮台",
+      "location": "东莞虎门威远炮台",
+      "currentLocationLabel": "东莞市虎门镇威远岛上",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史遗址"
+      ],
+      "aiReason": "全国重点文物保护单位，鸦片战争核心遗址，是东莞文学与历史叙事最有分量的物质坐标，悲壮故事永留史册。",
+      "relatedWorks": "《义律覆命书》",
+      "poeticCaption": "鸦片战争的海防前线。炮台上生锈的炮口，无声地讲述着关天培以身殉国的那个下午。",
+      "route": [
+        "广东省东莞市虎门镇威远岛上号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "鸦片战争的海防前线。炮台上生锈的炮口，无声地讲述着关天培以身殉国的那个下午。",
+      "relatedPeople": [
+        "林则徐",
+        "关天培"
+      ],
+      "sourceUrls": [
+        "https://m.mp.oeeee.com/a/BAAFRD000020231113874076.html"
+      ],
+      "coordinates": {
+        "lat": 22.831,
+        "lng": 113.623
+      },
+      "address": "广东省东莞市虎门镇威远岛上"
+    },
+    {
+      "id": "dg-014",
+      "category": "书店",
+      "city": "东莞",
+      "title": "东莞松山湖科技园·唐宁书店",
+      "location": "东莞松山湖科技园·唐宁书店",
+      "currentLocationLabel": "东莞市大岭山镇松山湖图书馆二楼",
+      "distance": "—",
+      "duration": "约60-90分钟",
+      "tags": [
+        "独立书店/书屋",
+        "独立书店"
+      ],
+      "aiReason": "唐宁书店以精品人文选书著称，坐落于风景如画的松山湖畔，将科技与人文有机结合，是东莞最雅致的阅读场所。",
+      "relatedWorks": "",
+      "poeticCaption": "图书馆藏书室改造的书吧，湖光山色入窗来。在东莞最美的科技园区，阅读有了奢侈的风景滤镜。",
+      "route": [
+        "广东省东莞市大岭山镇松山湖图书馆二楼号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "图书馆藏书室改造的书吧，湖光山色入窗来。在东莞最美的科技园区，阅读有了奢侈的风景滤镜。",
+      "sourceUrls": [
+        "https://m.maigoo.com/top/399877.html"
+      ],
+      "coordinates": {
+        "lat": 22.933,
+        "lng": 113.801
+      },
+      "address": "广东省东莞市大岭山镇松山湖图书馆二楼"
+    },
+    {
+      "id": "dg-015",
+      "category": "文学",
+      "city": "东莞",
+      "title": "蚝岗贝丘遗址",
+      "location": "蚝岗贝丘遗址",
+      "currentLocationLabel": "东莞市南城街道蚝岗社区",
+      "distance": "—",
+      "duration": "约45-60分钟",
+      "tags": [
+        "文学相关遗迹",
+        "历史遗址"
+      ],
+      "aiReason": "东莞文物八景之一，是珠三角新石器时代最重要的考古遗址之一，是书写东莞文明史前章节的唯一物质证据。",
+      "relatedWorks": "",
+      "poeticCaption": "五千年前的珠三角先民留下的贝壳与骨骼，是东莞文字诞生之前最古老的自白——我们曾在此生活。",
+      "route": [
+        "广东省东莞市南城街道蚝岗社区号"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+      "description": "五千年前的珠三角先民留下的贝壳与骨骼，是东莞文字诞生之前最古老的自白——我们曾在此生活。",
+      "sourceUrls": [
+        "https://www.timedg.com/p/21167823.shtml"
+      ],
+      "coordinates": {
+        "lat": 22.968,
+        "lng": 113.847
+      },
+      "address": "广东省东莞市南城街道蚝岗社区"
+    }
+  ]
+}

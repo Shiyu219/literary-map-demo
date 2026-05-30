@@ -1,0 +1,6 @@
+{
+  "name": "文艺路过",
+  "description": "AI城市文艺地图推荐助手。根据当前城市、附近地点、天气和兴趣偏好，生成诗意而高级的城市文艺散步路由与卡片。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
